@@ -1,0 +1,43 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Generated build outputs
+*.o
+*.obj
+*.d
+*.map
+*.elf
+*.exe
+*.dll
+*.so
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary and backup files
+*.bak
+*.orig
+*.tmp
+*~
+
+# Local-only generated directories
+local_runs/
+temporary_output/

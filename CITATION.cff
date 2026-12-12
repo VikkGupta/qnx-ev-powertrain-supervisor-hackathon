@@ -1,0 +1,5 @@
+﻿cff-version: 1.2.0
+message: "If you use this software, please cite the project using this metadata."
+title: "EV Powertrain Supervisor"
+type: software
+abstract: "An electric vehicle powertrain supervisory project combining energy-aware advisory optimization with independent QNX execution authority."
