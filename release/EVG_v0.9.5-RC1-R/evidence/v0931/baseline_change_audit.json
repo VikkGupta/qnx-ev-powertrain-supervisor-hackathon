@@ -1,0 +1,11 @@
+{
+  "workspace_original_files": 444,
+  "unchanged": 441,
+  "changed": [
+    "README.md",
+    "app/evg_qnx_rt_main.c",
+    "scripts/build.py"
+  ],
+  "missing": [],
+  "note": "before compact packaging; archived baseline/evidence files excluded from distributed source"
+}

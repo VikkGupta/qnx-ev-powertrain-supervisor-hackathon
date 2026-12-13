@@ -1,0 +1,90 @@
+Drive scenario 12; uncertainty 3 (0 = original nominal)
+Scheduler: SCHED_FIFO, priority: 22
+CLOCK_MONOTONIC reported resolution: 1000000 ns
+Runtime identity: uid=1000 euid=1000 gid=1000 egid=1000
+Timer backend: qnx-hrt
+HRT tolerance request accepted: 10000 ns (previous=0)
+Elapsed-time counter: QNX ClockCycles/TSC | frequency: 2688000000 cycles/s
+NOTE: QNX documents x86_64 cycles_per_sec as an estimated value; use it for diagnostic timing, not a calibrated metrology claim.
+Parameter artifact SHA-256: df0c748355970f6d7e641e910b36e78e1ba2f126a9860e6e779020f216e74449
+Plant API model: 0.9.0-energy-synthetic | API v2
+RC1 runtime variant: endurance; capacity=600 s
+Allocation scenario: live; UDP advisory, independent of control authority
+JEV peer 192.168.12.1:49094 session=420526007
+Starting 18000 OS cycles; each cycle performs 10 x 1 ms plant steps.
+Requested scheduler policy: SCHED_FIFO.
+Run mode: STRICT (stop on first full-period late release or batch overrun).
+No file I/O in control loop; optional bounded batch trace exported after run.
+
+=== EVG QNX 100 Hz RUNTIME REPORT v0.9.5-RC1-R ===
+Requested duration          : 180 s
+Run mode                    : STRICT (fail-stop)
+OS release period           : 10.000 ms (100.0 Hz target)
+Plant integration step      : 1.000 ms; 10 substeps/release
+Scheduled release slots     : 18000 / 18000
+Completed OS cycles         : 18000
+Release observations        : 18000
+Completed plant substeps    : 180000
+Simulated model time        : 180.000 s
+Wall-clock elapsed          : 180.000596 s
+Achieved plant-batch rate   : 100.000 Hz
+
+Guardian v0.7.1 timebase and authority:
+  wake snapshots recorded    : 18000
+  snapshot construction fail : 0
+  full-period-late wakes     : 0
+  max wake lateness          : 8907.266 us
+  timebase separation        : freshness=CLOCK_MONOTONIC; simulation=executed plant steps
+  missed slot policy         : no simulation advance; next wake gets new snapshot
+  legacy cap age semantics   : local receipt timestamp only; live split checked separately using source and receipt age
+  guardian decisions         : 18000
+  no legacy cap advice       : 18000
+  late-wake torque inhibits  : 0
+  hard-input/plant inhibits  : 0
+  dispatch deadline inhibits : 0
+  dispatch advice inhibits   : 0
+  dispatch gate stops        : 0
+  last guardian flags        : 0x00000001
+  guardian scope             : deterministic allocator; optional live split advisory; no legacy cap receiver
+
+ClockCycles timing (elapsed wall time; includes preemption):
+  counter frequency         : 2688000000 cycles/s
+  valid batch timing samples: 18000 / 18000
+  invalid batch timing obs. : 0
+  batch mean / max          : 113.353 / 3174.888 us
+  batch p99 / p99.9         : 265.486 / 504.890 us
+
+Thread CPU time (time actually executing):
+  batch mean / max          : 61.252 / 801.836 us
+  batch p99 / p99.9         : 100.874 / 256.773 us
+  elapsed-minus-CPU mean/max: 52.101 / 3092.137 us (includes preemption + measurement overhead)
+
+Slot-relative wake-to-wake inter-arrival jitter:
+  valid intervals measured  : 17999
+  invalid interval obs.     : 0
+  expected interval         : slot-index difference x 10 ms
+  signed mean jitter        : 0.019 us
+  min / max signed jitter   : -8055.246 / 8470.714 us
+  max absolute jitter       : 8470.714 us
+  abs jitter p99 / p99.9    : 708.567 / 1012.842 us
+  abs jitter histogram      : <=100us=5919, 100-500us=10982, 0.5-1ms=1079, 1-2ms=17, 2-5ms=0, >5ms=2
+
+Absolute release lateness vs CLOCK_MONOTONIC schedule:
+  mean / max                : 407.430 / 8907.266 us
+  p99 / p99.9               : 928.017 / 1157.171 us
+  release deadline misses   : 0 (wake >= 10 ms late)
+  missed release slots      : 0
+  batch execution overruns  : 0
+
+Final plant state:
+  vx                       : 16.000017 m/s
+  vy                       : 0.000000 m/s
+  yaw rate                 : 0.000000 rad/s
+  SOC                      : 0.789574
+  battery temperature      : 25.021829 degC
+============================================
+Allocation summary: mode=3 fallback_batches=6 invalid_preference_batches=0 shortfall_steps=80 reduced_substeps=0 max_shortfall_nm=431.291350785 max_authority_excess_nm=1.13686837722e-13
+Energy steps=180000 net_Wh=960.635721881 discharge_Wh=1062.5209467 recovered_Wh=101.88522482 terminal_Wh=957.84678841 motor_loss_Wh=269.582140721 gear_loss_Wh=34.2239237285 battery_loss_Wh=2.78893347131 wheel_Wh=579.04072396 aux_Wh=75
+JEV summary: sent=3600 send_failed=0 received=3600 accepted=3600 rejected=0 rx_errors=0 budget_hits=0 valid_batches=17994 expired_steps=0
+RC1 lease summary: horizon_rejects=0 lease_gate_inhibits=0 lease_nonzero_attempts=0
+RUNTIME BENCHMARK COMPLETED: all requested cycles executed without overrun.

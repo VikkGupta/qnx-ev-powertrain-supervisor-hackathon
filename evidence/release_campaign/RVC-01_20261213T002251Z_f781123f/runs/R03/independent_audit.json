@@ -1,0 +1,49 @@
+{
+  "expected_stop_predicates_met": null,
+  "issue_count": 0,
+  "issues": [],
+  "metrics": {
+    "advised_steps": 22330,
+    "chemical_wh": 588.9515711459417,
+    "completed_batches": 2400,
+    "coverage": 0.9304166666666667,
+    "distance_m": 651.8724852709178,
+    "endpoint_s": 24.0,
+    "energy_balance_error_wh": 5.600213626166806e-10,
+    "executed_steps": 24000,
+    "exit_code": 0,
+    "failed_slots": [],
+    "horizon_rejects": 1,
+    "maximum_release_lateness_ms": 1.998586,
+    "maximum_response_ms": 2.11006,
+    "minimum_margin_ms": 7.88994,
+    "model": "Plant API model: 0.9.0-energy-synthetic | API v2",
+    "p01_margin_ms": 8.905641,
+    "parameter_sha256": "df0c748355970f6d7e641e910b36e78e1ba2f126a9860e6e779020f216e74449",
+    "planned_batches": 2400,
+    "planned_coverage": 0.9304166666666667,
+    "restart_events": [
+      {
+        "event": "kill",
+        "exit": 1,
+        "host_monotonic_ns": "35725937000000",
+        "last_source": 1001,
+        "pid": "32608"
+      },
+      {
+        "event": "restart",
+        "first_source": 1176,
+        "host_monotonic_ns": "35727640000000",
+        "pid": "30744"
+      }
+    ],
+    "restart_gap_ms": 1703.0,
+    "session": "608158472",
+    "shortfall_steps": 0,
+    "wheel_wh": 506.51516041745043
+  },
+  "original_v6_result": "PASS",
+  "result": "PASS",
+  "runtime": "COMPLETE",
+  "scope": "sampled trace and independent raw-record recomputation"
+}

@@ -1,0 +1,5 @@
+#include "evg_journey.h"
+#include <math.h>
+#include <stdio.h>
+#define CK(x) do{++n;if(!(x)){fprintf(stderr,"FAIL %d %s\n",__LINE__,#x);return 1;}}while(0)
+int main(void){unsigned n=0,s,k,u;evg_plant_t p;evg931_drive_t d;double a[2];CK(!evg931_batches(6));CK(!evg931_batches(14));CK(!evg931_initial(14,&p));for(s=7;s<=13;s++){unsigned b=evg931_batches(s);CK(b>0);CK(evg931_initial(s,&p));CK(!evg931_drive(s,b,&p,&d));CK(!evg931_truth(s,6,0,a));CK(!evg931_truth(s,0,b,a));for(k=0;k<b;k+=137){CK(evg931_drive(s,k,&p,&d));CK(d.mu>=.05&&d.mu<=1.5&&fabs(d.grade)<=.15);CK(d.target_speed>=4&&d.target_speed<=45&&d.demand>=-1800&&d.demand<=2400);for(u=0;u<=5;u++){CK(evg931_truth(s,u,k,a));CK(a[0]>=.09&&a[0]<=.18&&a[1]>=.045&&a[1]<=.18);}}CK(evg931_truth(s,3,b/5-1,a)&&a[1]==.065);CK(evg931_truth(s,3,b/5,a)&&a[1]==.18);}CK(evg931_initial(7,&p));CK(evg931_drive(7,0,&p,&d));double demand=d.demand;p.state[0]+=2;CK(evg931_drive(7,0,&p,&d)&&d.demand<demand);CK(evg931_truth(13,5,48000,a)&&fabs(a[1]-.065)<1e-12&&fabs(a[0]-.15)<1e-12);printf("PASS %u v0931 assertions\n",n);return 0;}

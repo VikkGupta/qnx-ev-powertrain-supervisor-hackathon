@@ -1,0 +1,82 @@
+Drive scenario 11; uncertainty 0 (0 = original nominal)
+Scheduler: SCHED_OTHER, priority: 0
+CLOCK_MONOTONIC reported resolution: 1 ns
+Elapsed-time counter: host CLOCK_MONOTONIC fallback | frequency: 1000000000 cycles/s
+Parameter artifact SHA-256: df0c748355970f6d7e641e910b36e78e1ba2f126a9860e6e779020f216e74449
+Plant API model: 0.9.0-energy-synthetic | API v2
+Allocation scenario: optimized; in-process baseline; NO live JEV
+Starting 1200 OS cycles; each cycle performs 10 x 1 ms plant steps.
+Requested scheduler policy: SCHED_OTHER; no high-resolution timer permission requested.
+Run mode: STRICT (stop on first full-period late release or batch overrun).
+No file I/O in control loop; optional bounded batch trace exported after run.
+
+=== EVG QNX 100 Hz RUNTIME REPORT v0.9.3.1 ===
+Requested duration          : 12 s
+Run mode                    : STRICT (fail-stop)
+OS release period           : 10.000 ms (100.0 Hz target)
+Plant integration step      : 1.000 ms; 10 substeps/release
+Scheduled release slots     : 1200 / 1200
+Completed OS cycles         : 1200
+Release observations        : 1200
+Completed plant substeps    : 12000
+Simulated model time        : 12.000 s
+Wall-clock elapsed          : 12.000142 s
+Achieved plant-batch rate   : 99.999 Hz
+
+Guardian v0.7.1 timebase and authority:
+  wake snapshots recorded    : 1200
+  snapshot construction fail : 0
+  full-period-late wakes     : 0
+  max wake lateness          : 1892.489 us
+  timebase separation        : freshness=CLOCK_MONOTONIC; simulation=executed plant steps
+  missed slot policy         : no simulation advance; next wake gets new snapshot
+  legacy cap age semantics   : local receipt timestamp only; live split checked separately using source and receipt age
+  guardian decisions         : 1200
+  no legacy cap advice       : 1200
+  late-wake torque inhibits  : 0
+  hard-input/plant inhibits  : 0
+  dispatch deadline inhibits : 0
+  dispatch advice inhibits   : 0
+  dispatch gate stops        : 0
+  last guardian flags        : 0x00000001
+  guardian scope             : deterministic allocator; optional live split advisory; no legacy cap receiver
+
+ClockCycles timing (elapsed wall time; includes preemption):
+  counter frequency         : 1000000000 cycles/s
+  valid batch timing samples: 1200 / 1200
+  invalid batch timing obs. : 0
+  batch mean / max          : 17.840 / 458.319 us
+  batch p99 / p99.9         : 103.566 / 416.235 us
+
+Thread CPU time (time actually executing):
+  batch mean / max          : 16.867 / 456.849 us
+  batch p99 / p99.9         : 102.562 / 413.885 us
+  elapsed-minus-CPU mean/max: 0.973 / 19.475 us (includes preemption + measurement overhead)
+
+Slot-relative wake-to-wake inter-arrival jitter:
+  valid intervals measured  : 1199
+  invalid interval obs.     : 0
+  expected interval         : slot-index difference x 10 ms
+  signed mean jitter        : 0.038 us
+  min / max signed jitter   : -1753.400 / 1819.373 us
+  max absolute jitter       : 1819.373 us
+  abs jitter p99 / p99.9    : 600.309 / 1753.400 us
+  abs jitter histogram      : <=100us=1158, 100-500us=29, 0.5-1ms=8, 1-2ms=4, 2-5ms=0, >5ms=0
+
+Absolute release lateness vs CLOCK_MONOTONIC schedule:
+  mean / max                : 99.813 / 1892.489 us
+  p99 / p99.9               : 329.055 / 1662.745 us
+  release deadline misses   : 0 (wake >= 10 ms late)
+  missed release slots      : 0
+  batch execution overruns  : 0
+
+Final plant state:
+  vx                       : 19.999976 m/s
+  vy                       : 0.000000 m/s
+  yaw rate                 : 0.000000 rad/s
+  SOC                      : 0.798847
+  battery temperature      : 25.001643 degC
+============================================
+Allocation summary: mode=1 fallback_batches=0 invalid_preference_batches=0 shortfall_steps=10 reduced_substeps=0 max_shortfall_nm=197.158556467 max_authority_excess_nm=1.13686837722e-13
+Energy steps=12000 net_Wh=106.329379815 discharge_Wh=106.329379815 recovered_Wh=0 terminal_Wh=106.123723143 motor_loss_Wh=9.91990763767 gear_loss_Wh=2.73611446517 battery_loss_Wh=0.205656671692 wheel_Wh=88.4677010404 aux_Wh=5
+RUNTIME BENCHMARK COMPLETED: all requested cycles executed without overrun.

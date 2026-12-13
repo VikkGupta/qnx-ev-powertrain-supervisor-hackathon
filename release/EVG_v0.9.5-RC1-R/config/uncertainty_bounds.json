@@ -1,0 +1,1 @@
+{"front_a":[0.09,0.18],"rear_a":[0.045,0.18],"units":"W/Nm^2","profiles":{"U0":"nominal","U1":"front step to 0.15 at 8 s","U2":"rear step to 0.13 at 8 s","U3":"rear step to 0.18 at 8 s","U4":"ramp 8–16 s to front 0.09 and rear 0.15"},"status":"synthetic, deterministic, no measurement noise"}

@@ -1,0 +1,66 @@
+{
+  "README.md": {
+    "sha256": "4b09f437a0784c2b185534221497fddba76b3fe9e03fe0f24e83771427783fe1",
+    "bytes": 5568
+  },
+  "TRACEABILITY.md": {
+    "sha256": "10b5b19ec44f6a9bd8d686d1e36872455d9dd8d360efea4df2c783d19250b01d",
+    "bytes": 4398
+  },
+  "profile.example.json": {
+    "sha256": "64ff8e5690db1081822fd87a64d2c7ea157fce72c164782c7a95c58f79ef447f",
+    "bytes": 446
+  },
+  "scripts/release/audit_rvc01.py": {
+    "sha256": "01b628ee7fe88a1105c7397d38b0ca7575dd1b87f97f8719d8da127b46cc7ab9",
+    "bytes": 22772
+  },
+  "scripts/release/custody_rvc01.py": {
+    "sha256": "9a96114ae1f8c4c0614164c9008046b9d101586ffff55dfe40234025f403b137",
+    "bytes": 7298
+  },
+  "scripts/release/evidence_rvc01.py": {
+    "sha256": "04d924d816f4458f3f31b87a4aabd9faf3f059c5df63c5920aecca8b7e500959",
+    "bytes": 6356
+  },
+  "scripts/release/export_studio_rvc01.py": {
+    "sha256": "e7b72bde4072ab3e438c77ea23b518b3b83d2e7f1b9a90c2f5eab6d4627b9fc1",
+    "bytes": 6402
+  },
+  "scripts/release/run_rvc01.py": {
+    "sha256": "b13518c69343ead10b7834d0d64e39fcef28624ed685032bd5b0edfe27227581",
+    "bytes": 16260
+  },
+  "scripts/release/rvc01.py": {
+    "sha256": "9ed1d12e5079b5cf098cb556da3d31d0444c5685b5b2cdc362727a3eaf7e65fe",
+    "bytes": 6045
+  },
+  "scripts/release/verify_rvc01.py": {
+    "sha256": "9627dea54023196cb8264a1ae1eae30a78dccaf76965b0290a023b26d6837b97",
+    "bytes": 3328
+  },
+  "tests/release/test_rvc01.py": {
+    "sha256": "a2f62cec1716d949fa2eced74a02063cb1e353771805b7b75965c230f9f27df0",
+    "bytes": 21084
+  },
+  "verification/commands.jsonl": {
+    "sha256": "5c3fada79b2613bf20881ca40326cce7265aa31e8708e0a6a8b222c5c5b31234",
+    "bytes": 24048
+  },
+  "verification/host-tests.txt": {
+    "sha256": "8f0ff74212850e6cca5bd311fa9a78d2b811a13ad74cdb47afafeb4a075891ec",
+    "bytes": 2719
+  },
+  "verification/local-baseline-lock.json": {
+    "sha256": "0f885c7d868fea0b54900a3d7e60db1f1ab887a6ca62678256a33e029a7a53b7",
+    "bytes": 13362
+  },
+  "verification/matrix.txt": {
+    "sha256": "72057d7884bc6b12e5176b06ff186ab8d0e887e20b9bc3541f35079282728a17",
+    "bytes": 2093
+  },
+  "verification/regressions.txt": {
+    "sha256": "7130c699d55dee3acc2a211e389126c17f0483e8187ffdf0967cdb5281c42d29",
+    "bytes": 1215
+  }
+}

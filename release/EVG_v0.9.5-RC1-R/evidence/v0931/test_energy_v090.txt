@@ -1,0 +1,36 @@
+PASS motor mixed terms
+PASS negative coefficients
+PASS nonfinite torque
+PASS zero rotating
+PASS negative speed rejected
+PASS battery cold
+PASS battery valid
+PASS battery reject above limit
+PASS battery exact discharge limit
+PASS battery exact charge limit
+PASS SOC min
+PASS SOC discharge half
+PASS SOC charge half
+PASS SOC max
+PASS thermal 50
+PASS thermal 55
+PASS thermal 60
+PASS quadratic propulsion
+PASS quadratic regen
+PASS disconnected feasible bands
+PASS vertex only
+PASS constant feasible
+PASS fixed load infeasible
+PASS linear limit
+PASS linear regen
+PASS invalid polynomial
+PASS init
+PASS 1000 committed steps
+PASS chemical power integration
+PASS whole power chain
+PASS unsupported cornering atomic
+PASS fixed load at thermal inhibit atomic
+PASS actual discharge limiter
+PASS actual charge limiter
+PASS invalid input atomic
+35/35 assertions passed

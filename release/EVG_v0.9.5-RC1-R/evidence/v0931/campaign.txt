@@ -1,0 +1,13 @@
+PASS S07 U0 nominal: 120000 steps, 672.041525045 Wh, wheel 1519405.4821 J, distance 2909.99064 m, shortfall 40
+PASS S08 U0 nominal: 180000 steps, 348.503524795 Wh, wheel 570039.748405 J, distance 1955.00912 m, shortfall 90
+PASS S09 U0 nominal: 300000 steps, 2564.61285389 Wh, wheel 6207242.77749 J, distance 9329.99446 m, shortfall 0
+PASS S10 U0 nominal: 300000 steps, 1131.84318261 Wh, wheel 2275379.56701 J, distance 5860 m, shortfall 20
+PASS S11 U0 nominal: 120000 steps, 351.789301709 Wh, wheel 726082.001417 J, distance 1698.94556 m, shortfall 9520
+PASS S12 U0 nominal: 180000 steps, 958.85491116 Wh, wheel 2084546.60625 J, distance 4379.98346 m, shortfall 80
+PASS S12 U3 fixed: 180000 steps, 960.685068472 Wh, wheel 2084546.60625 J, distance 4379.98346 m, shortfall 80
+PASS S12 U3 nominal: 180000 steps, 961.359532391 Wh, wheel 2084546.60625 J, distance 4379.98346 m, shortfall 80
+PASS S12 U3 oracle: 180000 steps, 960.399521789 Wh, wheel 2084546.60625 J, distance 4379.98346 m, shortfall 80
+PASS S13 U0 nominal: 600000 steps, 2740.54333997 Wh, wheel 6395931.03618 J, distance 11444.9931 m, shortfall 60
+PASS S13 U5 fixed: 600000 steps, 2744.86860516 Wh, wheel 6395931.03618 J, distance 11444.9931 m, shortfall 60
+PASS S13 U5 nominal: 600000 steps, 2745.90677316 Wh, wheel 6395931.03618 J, distance 11444.9931 m, shortfall 60
+PASS S13 U5 oracle: 600000 steps, 2744.14184251 Wh, wheel 6395931.03618 J, distance 11444.9931 m, shortfall 60

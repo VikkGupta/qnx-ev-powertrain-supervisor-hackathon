@@ -1,0 +1,36 @@
+# EVG v0.9.1 deterministic allocation — design and interface
+Status: hackathon implementation candidate, host functional verification complete; QNX and joint acceptance open.
+Baseline: v0.9.0 tag `evg-v0.9.0-qnx-nominal-verified`, commit `43e5d9f250dda2c644db0c315bdef5f82ccbcc1e`. Exact shared JSON SHA-256 `df0c748355970f6d7e641e910b36e78e1ba2f126a9860e6e779020f216e74449`.
+
+## Requirements and decision hierarchy
+1. Mandatory state/input/authority validation and Guardian inhibits take priority over requested total torque or energy preference.
+2. Signed total aggregate wheel torque D (Nm) is the authoritative demand. No opposite-direction or above-demand allocation. Forward straight-line only; no mixed axle signs, steering, reverse, brake blending, launch or individual-wheel dynamics.
+3. For instantaneous reachable limits, maximize delivered magnitude q <= |D|. If full demand is feasible, retain it. Among feasible allocations at that total, choose nearest front wheel share beta to a valid in-process preference (0..1). Fallback target beta=.5 for absent, unavailable, infeasible or invalid preference. Neither fallback nor zero command is asserted physically safe for a real vehicle.
+4. Independent axle magnitude increases <=20 Nm/actually executed 10 ms batch, decreases immediate, zero-crossing required before reversal. Use previous **invoked** shaft command, not the previously proposed or simulated actual torque. No additional increase between substeps; a reduction persists within that batch. Skipped slots grant no slew allowance. Report signed shortfall D minus delivered torque.
+5. The existing Guardian remains final restrictive arbitration and uses unchanged code/ABI. After its output, evaluate current-state physical feasibility, permit only additional reductions and re-evaluate. Perform existing per-invocation deadline/clock gate after this check. Diagnostic gate can force zero; strict gate can stop. The transactional energy plant refuses an infeasible step. No plant state is mutated by the allocator or pre-dispatch feasibility check.
+6. No live JEV, source-age/receipt identity transport or optional cap transport in this release. The simulated preference is an in-process test input, not a received Guardian advisory. The legacy Guardian cap-advice counter is separate from simulated preference fallback. Deadline gate is not atomic with the plant invocation; production actuator/watchdog safety is outside scope.
+
+## Mathematical allocation
+Let s=sign(D), x,y >=0 front/rear wheel torque magnitudes, q=x+y. Conversion factors k_i=g_i*eta for motoring, g_i/eta for regen; T_i=s*x_i/k_i. At D=0 only x=y=0 is authorized. At a fixed current plant state and road friction, front/rear reachable bounds F,R are the minimum of:
+- motor peak torque, speed-dependent motoring power torque, regen torque magnitude;
+- static tire force times wheel radius converted to wheel torque;
+- Guardian fixed 150/180 Nm shaft cap;
+- magnitude rise allowance from last dispatched command (zero on opposite-sign history).
+Both bounds are zero for inherited mandatory SOC or thermal inhibits. Current plant operating-domain constraints are validated. Static tire load is inherited; no lateral operation.
+
+With unchanged positive quadratic motor losses and fixed motor speed, terminal power is P(x,y)=af*x^2+ar*y^2+bf*x+br*y+C, with ai=a_motor_i/k_i^2, bi=s*omega_i/k_i, C=sum(speed/fixed losses)+aux. The battery envelope is computed with the existing v0.9.0 functions and enforced as -Pcharge <= P <= Pdischarge. Candidate points are checked using actual shared loss and battery functions; no terminal clipping or relaxed electrical limits.
+
+Primary solve: q=min(|D|,F+R), feasible x in [max(0,q-R),min(q,F)]. Search both directions from interval ends toward clamped desired x=beta*q, using the existing convex quadratic solver for largest feasible interpolation factor. This covers disconnected charge-limited split intervals. Compare feasible candidates by q, then distance from preference.
+
+If no full q solution: maximum below demand must be at a box edge or at a smooth power level tangent where dP/dx=dP/dy; enumerate four clipped edges and the tangent line. Then retry preference selection at best reachable q. Each segment uses bounded solver calls and bounded nextafter/interior probes; no unbounded iterative optimizer or heap allocations. Near exact roots, floating-point recomputation can conservatively reject or reduce a boundary-only solution. An independent 50-digit Decimal reference instead partitions q by clamped-vertex and endpoint crossings, then analytic power roots. It does not import the C search algorithm.
+
+The 1e-8 Nm absolute authority and candidate comparison tolerance is for floating arithmetic only. Independent allocation oracle acceptance: 1e-5 Nm total-objective error, 1e-5 absolute preference-distance error, 1e-7 W electrical audit tolerance. Actual battery evaluator uses strict envelope inequality without power clipping. Do not equate finite tests to a proof over all floating-point inputs.
+
+## Public API (native, not wire format)
+`common/evg_allocation.h` is authoritative. `evg_split_preference_t {int status; double beta;}` is an internal test adapter. Codes: 0 ABSENT, 1 VALID, 2 INFEASIBLE, 3 UNAVAILABLE. Nonfinite/out-of-range VALID or unknown status produces fallback and BAD_PREF flag. `evg_allocate(plant,D,mu,grade,prior_f,prior_r,pref,out)` is pure; returns OK=0, INVALID=1, INFEASIBLE=2. Result contains demanded/delivered/shortfall wheel torque, front/rear shaft torque, preferred/actual beta, predicted terminal W and flags FALLBACK=1, SHORTFALL=2, INHIBIT=4, BAD_PREF=8. Output values are not authorization if return nonzero. Actual beta is reported 0 at zero delivered torque. `evg_allocate_guarded` invokes existing Guardian once and restores previous dispatched history; ordering state advances only through Guardian. `evg_allocation_finalize` validates command and current plant state using the pure physical evaluator, allowing only reductions; the caller sets invocation history and calls `evg_energy_step` after deadline authorization. Numerical/physical failures fail-stop without a committed infeasible plant step.
+
+## Demonstration modes
+`--allocation fixed` and `optimized` share 4 s pattern of D=+1200,+1600,-900,0 Nm, 1 s each, by executed batch. Fixed requests fallback target 0.5. Optimized uses synthetic analytical preference .065/(.12+.065)=.351351... (NOT JEV), with same total authority and constraints. `transition`: D=1200 Nm, 75% for 1 s, 25% for 1 s, absent for 1 s, invalid NaN for 1 s. Pattern repeats. In all modes initial ramp and sign-reversal shortfall are explicit. Scheduled run telemetry is aggregate only; offline comparison emits separate CSV traces with synthetic timestamps. Do not use scheduled runs with differing skipped slots for energy comparisons.
+
+## Deferred v0.9.2
+Coherent C-owned observation ID/time and quality, parameter identity, session/sequence and source/receipt freshness, nonblocking latest-value adapter, explicit invalid/stale handling before dispatch, optional caps if justified, Person B's actual Python recommendation, new fault/load campaign. The current native struct is not a wire protocol. No changes to Person B branch or model hash. Joint G1/G2 acceptance still pending.

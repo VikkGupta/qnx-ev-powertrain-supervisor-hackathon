@@ -1,0 +1,48 @@
+{
+  "allow_same_source_new_sequence": {
+    "compiled": true,
+    "detected": true,
+    "failures": [
+      "FAIL same source higher sequence cannot refresh",
+      "FAIL new advice",
+      "FAIL deadband"
+    ]
+  },
+  "unbounded_dynamic_demand": {
+    "compiled": true,
+    "detected": true,
+    "failures": [
+      "FAIL bounded change outside"
+    ]
+  },
+  "accept_opposite_direction": {
+    "compiled": true,
+    "detected": true,
+    "failures": [
+      "FAIL sign transition"
+    ]
+  },
+  "ignore_source_ttl": {
+    "compiled": true,
+    "detected": true,
+    "failures": [
+      "FAIL TTL +1 rejects",
+      "FAIL expired lease zeros dispatch"
+    ]
+  },
+  "ignore_version": {
+    "compiled": true,
+    "detected": true,
+    "failures": [
+      "FAIL v1 not accepted on v2 link",
+      "FAIL v2 accepted"
+    ]
+  },
+  "ignore_deadband_exit": {
+    "compiled": true,
+    "detected": true,
+    "failures": [
+      "FAIL deadband exit"
+    ]
+  }
+}

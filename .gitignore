@@ -41,3 +41,11 @@ Thumbs.db
 # Local-only generated directories
 local_runs/
 temporary_output/
+
+# Generated campaign outputs; keep private workspace outside checkout
+release/EVG_v0.9.5-RC1-R/RC1R_campaigns/
+release/EVG_v0.9.5-RC1-R/RC1R_target_evidence/
+release/EVG_v0.9.5-RC1-R/evidence/final/
+release/RVC-01-KA/profile.json
+private/
+VM_Backups/

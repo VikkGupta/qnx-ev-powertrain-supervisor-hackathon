@@ -1,4 +1,15 @@
-﻿# Changelog
+# Changelog
+
+## v0.9.5-RC1-R — final RVC-01 evidence (2026-12-13)
+
+- Added the exact frozen integrated release and KA orchestration, without changing existing contributor optimizer files.
+- Added public selected traces from the 21/21 passing native campaign and four recorded replay fixtures.
+- Added evidence provenance, verification commands and known limitations.
+- Final dashboard UI and video pending.
+
+## Initial contributor snapshot
+
+# Changelog
 
 ## Unreleased — Initial Person B contribution
 

@@ -1,0 +1,362 @@
+{
+  "model_id": "EVG-EM-v0.9.0-synthetic-R01",
+  "status": "Hackathon synthetic candidate, not calibrated; pending joint approval",
+  "loss_boundary": "combined motor+inverter; gear separate; both energized even at zero torque",
+  "resistance_equation": "R25*(1+alpha*(temp_c-25))",
+  "plant_parameters": {
+    "mass_kg": {
+      "index_1_based": 1,
+      "unit": "kg",
+      "value": 2000.0,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "yaw_inertia_kgm2": {
+      "index_1_based": 2,
+      "unit": "kg*m^2",
+      "value": 3315.0,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "a_cg_to_front_m": {
+      "index_1_based": 3,
+      "unit": "m",
+      "value": 1.46025,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "b_cg_to_rear_m": {
+      "index_1_based": 4,
+      "unit": "m",
+      "value": 1.48975,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "wheelbase_m": {
+      "index_1_based": 5,
+      "unit": "m",
+      "value": 2.95,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "wheel_radius_m": {
+      "index_1_based": 6,
+      "unit": "m",
+      "value": 0.338,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "gravity_mps2": {
+      "index_1_based": 7,
+      "unit": "m/s^2",
+      "value": 9.81,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "air_density_kgpm3": {
+      "index_1_based": 8,
+      "unit": "kg/m^3",
+      "value": 1.225,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "drag_area_m2": {
+      "index_1_based": 9,
+      "unit": "m^2",
+      "value": 0.5405000000000001,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "rolling_resistance_coefficient": {
+      "index_1_based": 10,
+      "unit": "1",
+      "value": 0.012,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "front_axle_cornering_stiffness_nprad": {
+      "index_1_based": 11,
+      "unit": "N/rad",
+      "value": 140000.0,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "rear_axle_cornering_stiffness_nprad": {
+      "index_1_based": 12,
+      "unit": "N/rad",
+      "value": 140000.0,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "front_gear_ratio": {
+      "index_1_based": 13,
+      "unit": "1",
+      "value": 9.0,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "rear_gear_ratio": {
+      "index_1_based": 14,
+      "unit": "1",
+      "value": 9.0,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "gear_efficiency": {
+      "index_1_based": 15,
+      "unit": "1",
+      "value": 0.97,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "front_motor_peak_torque_nm": {
+      "index_1_based": 16,
+      "unit": "Nm",
+      "value": 200.0,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "front_motor_regen_torque_nm": {
+      "index_1_based": 17,
+      "unit": "Nm magnitude",
+      "value": 160.0,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "front_motor_peak_power_w": {
+      "index_1_based": 18,
+      "unit": "W",
+      "value": 90000.0,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "front_motor_max_speed_radps": {
+      "index_1_based": 19,
+      "unit": "rad/s",
+      "value": 1675.5160819145563,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "front_motor_efficiency": {
+      "index_1_based": 20,
+      "unit": "1",
+      "value": 0.94,
+      "source_status": "Legacy slot retained for shape; unused by v0.9 loss model"
+    },
+    "front_regen_efficiency": {
+      "index_1_based": 21,
+      "unit": "1",
+      "value": 0.9,
+      "source_status": "Legacy slot retained for shape; unused by v0.9 loss model"
+    },
+    "rear_motor_peak_torque_nm": {
+      "index_1_based": 22,
+      "unit": "Nm",
+      "value": 280.0,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "rear_motor_regen_torque_nm": {
+      "index_1_based": 23,
+      "unit": "Nm magnitude",
+      "value": 220.0,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "rear_motor_peak_power_w": {
+      "index_1_based": 24,
+      "unit": "W",
+      "value": 135000.0,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "rear_motor_max_speed_radps": {
+      "index_1_based": 25,
+      "unit": "rad/s",
+      "value": 1675.5160819145563,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "rear_motor_efficiency": {
+      "index_1_based": 26,
+      "unit": "1",
+      "value": 0.94,
+      "source_status": "Legacy slot retained for shape; unused by v0.9 loss model"
+    },
+    "rear_regen_efficiency": {
+      "index_1_based": 27,
+      "unit": "1",
+      "value": 0.9,
+      "source_status": "Legacy slot retained for shape; unused by v0.9 loss model"
+    },
+    "ocv_at_soc_0_v": {
+      "index_1_based": 28,
+      "unit": "V",
+      "value": 620.0,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "ocv_at_soc_50_v": {
+      "index_1_based": 29,
+      "unit": "V",
+      "value": 713.0,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "ocv_at_soc_100_v": {
+      "index_1_based": 30,
+      "unit": "V",
+      "value": 806.0,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "pack_capacity_ah": {
+      "index_1_based": 31,
+      "unit": "Ah",
+      "value": 120.0,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "pack_resistance_at_25c_ohm": {
+      "index_1_based": 32,
+      "unit": "ohm",
+      "value": 0.035,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "resistance_temp_coefficient_per_k": {
+      "index_1_based": 33,
+      "unit": "1/K",
+      "value": -0.006,
+      "source_status": "Proposed signed coefficient matching Person B analytical vectors; synthetic"
+    },
+    "max_discharge_current_a": {
+      "index_1_based": 34,
+      "unit": "A",
+      "value": 360.0,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "max_charge_current_a": {
+      "index_1_based": 35,
+      "unit": "A magnitude",
+      "value": 200.0,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "max_discharge_power_w": {
+      "index_1_based": 36,
+      "unit": "W",
+      "value": 250000.0,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "max_charge_power_w": {
+      "index_1_based": 37,
+      "unit": "W magnitude",
+      "value": 140000.0,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "pack_thermal_capacity_j_per_k": {
+      "index_1_based": 38,
+      "unit": "J/K",
+      "value": 450000.0,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "pack_cooling_ua_w_per_k": {
+      "index_1_based": 39,
+      "unit": "W/K",
+      "value": 100.0,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "ambient_temperature_c": {
+      "index_1_based": 40,
+      "unit": "degC",
+      "value": 25.0,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "auxiliary_power_w": {
+      "index_1_based": 41,
+      "unit": "W",
+      "value": 1500.0,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "minimum_soc_fraction": {
+      "index_1_based": 42,
+      "unit": "1",
+      "value": 0.05,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "maximum_soc_fraction": {
+      "index_1_based": 43,
+      "unit": "1",
+      "value": 0.95,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "thermal_derate_start_c": {
+      "index_1_based": 44,
+      "unit": "degC",
+      "value": 50.0,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "thermal_safe_c": {
+      "index_1_based": 45,
+      "unit": "degC",
+      "value": 60.0,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "nominal_pack_voltage_v_traceability_only": {
+      "index_1_based": 46,
+      "unit": "V",
+      "value": 700.0,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "forward_speed_floor_mps": {
+      "index_1_based": 47,
+      "unit": "m/s",
+      "value": 0.5,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "maximum_steering_angle_rad": {
+      "index_1_based": 48,
+      "unit": "rad",
+      "value": 0.5,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "minimum_road_friction": {
+      "index_1_based": 49,
+      "unit": "1",
+      "value": 0.05,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "maximum_road_friction": {
+      "index_1_based": 50,
+      "unit": "1",
+      "value": 1.5,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "maximum_abs_road_grade_rad": {
+      "index_1_based": 51,
+      "unit": "rad",
+      "value": 0.15,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "minimum_pack_temperature_c": {
+      "index_1_based": 52,
+      "unit": "degC",
+      "value": -40.0,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "maximum_pack_temperature_c": {
+      "index_1_based": 53,
+      "unit": "degC",
+      "value": 120.0,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "maximum_forward_speed_mps": {
+      "index_1_based": 54,
+      "unit": "m/s",
+      "value": 80.0,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "maximum_abs_lateral_speed_mps": {
+      "index_1_based": 55,
+      "unit": "m/s",
+      "value": 40.0,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    },
+    "maximum_abs_yaw_rate_radps": {
+      "index_1_based": 56,
+      "unit": "rad/s",
+      "value": 5.0,
+      "source_status": "Build-time fixed calibration; source values carried from v0.3 baseline"
+    }
+  },
+  "front_motor": {
+    "a_w_per_nm2": 0.12,
+    "b_w_per_rad_s": 0.0,
+    "c_w_per_rad_s2": 0.004,
+    "d_w": 350.0
+  },
+  "rear_motor": {
+    "a_w_per_nm2": 0.065,
+    "b_w_per_rad_s": 0.0,
+    "c_w_per_rad_s2": 0.006,
+    "d_w": 600.0
+  },
+  "policy": {
+    "discharge_full_soc": 0.15,
+    "charge_full_soc": 0.9,
+    "power_derating": "multiply nominal/current-derived terminal envelope by SOC and thermal scale"
+  },
+  "provenance": "Inherited v0.8.3 prototype defaults except signed R coefficient; loss coefficients from prior design illustration, no physical calibration."
+}

@@ -1,0 +1,224 @@
+build/host/test_allocation
+PASS initialize
+PASS wheel conversion full
+PASS pure allocation
+PASS fallback absent
+PASS invalid beta fallback
+PASS out of range fallback
+PASS infeasible advice fallback
+PASS endpoint zero front
+PASS endpoint zero rear
+PASS invalid demand
+PASS invalid history
+PASS invalid friction
+PASS startup slew cap
+PASS coordinated transfer
+PASS falling demand
+PASS reverse first zero
+PASS regen wheel conversion
+PASS zero demand
+PASS huge demand bounded
+PASS asymmetric physical cap
+PASS high speed power cap
+PASS low friction cap
+PASS mandatory SOC inhibit
+PASS hot fixed load infeasible
+PASS joint battery propulsion
+PASS final physically feasible
+PASS joint battery regen
+PASS fixed load infeasible
+PASS regen supplies fixed load
+PASS disconnected split left
+PASS disconnected split right
+PASS edge root regression
+PASS final rejects authority cap
+PASS final rejects demand excess
+PASS final rejects sign
+PASS final rejects slew
+PASS final only reduces physical demand
+PASS guardian coordinated and history unchanged
+PASS guardian replay rejection
+PASS guardian late zero
+PASS demo schedule constant transfer demand
+41/41 allocation assertions passed
+build/host/test_dispatch
+PASS AUTH-valid-signs
+PASS AUTH-ttl-minus1
+PASS AUTH-ttl-equality
+PASS AUTH-ttl-plus1
+PASS AUTH-advice-strict-zero
+PASS AUTH-deadline-minus1
+PASS AUTH-deadline-equality
+PASS AUTH-deadline-plus1
+PASS AUTH-strict-stop
+PASS AUTH-combined-strict
+PASS AUTH-combined-diag
+PASS AUTH-future-receipt
+PASS AUTH-clock-before-wake
+PASS AUTH-clock-regression
+PASS AUTH-clock-failure
+PASS AUTH-no-advice
+PASS AUTH-mandatory-inhibit
+PASS AUTH-late-inhibit
+PASS AUTH-invalid-candidate
+PASS AUTH-nonfinite-candidate
+PASS AUTH-overflow-safe
+PASS AUTH-null-time
+PASS AUTH-zero-period
+EVG dispatch: 23 PASS, 0 FAIL
+build/host/test_energy_v090
+PASS motor mixed terms
+PASS negative coefficients
+PASS nonfinite torque
+PASS zero rotating
+PASS negative speed rejected
+PASS battery cold
+PASS battery valid
+PASS battery reject above limit
+PASS battery exact discharge limit
+PASS battery exact charge limit
+PASS SOC min
+PASS SOC discharge half
+PASS SOC charge half
+PASS SOC max
+PASS thermal 50
+PASS thermal 55
+PASS thermal 60
+PASS quadratic propulsion
+PASS quadratic regen
+PASS disconnected feasible bands
+PASS vertex only
+PASS constant feasible
+PASS fixed load infeasible
+PASS linear limit
+PASS linear regen
+PASS invalid polynomial
+PASS init
+PASS 1000 committed steps
+PASS chemical power integration
+PASS whole power chain
+PASS unsupported cornering atomic
+PASS fixed load at thermal inhibit atomic
+PASS actual discharge limiter
+PASS actual charge limiter
+PASS invalid input atomic
+35/35 assertions passed
+build/host/test_guardian
+EVG guardian: 39 PASS, 0 FAIL
+build/host/test_guardian_time
+EVG guardian timebase: 18 PASS, 0 FAIL
+build/host/test_link
+PASS observation golden bytes
+PASS advisory golden bytes
+PASS length short
+PASS length long
+PASS version
+PASS hash
+PASS reserved
+PASS status
+PASS NaN
+PASS out of range
+PASS unsent source rejected
+PASS record source
+PASS duplicate observation rejected
+PASS future observation rejected
+PASS stale source rejected
+PASS foreign session
+PASS unknown source
+PASS valid
+PASS selected
+PASS duplicate no refresh
+PASS reordered
+PASS source equality
+PASS source plus one
+PASS gate equality retains authority
+PASS gate expired zero
+PASS gate preserves strict stop
+PASS gate invalid clock zero
+PASS future receipt
+PASS changed demand
+PASS expired fallback
+PASS explicit infeasible replaces lease
+PASS new seq clock regression
+PASS ring overwrite
+PASS evicted source
+PASS new source
+PASS old source even newer seq
+PASS bad quality not recorded
+PASS nonfinite observation not encoded
+Link: 38/38 passed
+build/host/test_link_v2
+PASS v2 encode
+PASS reject same model measurement timestamp
+PASS reject nonfinite
+PASS source ring record
+PASS v1 not accepted on v2 link
+PASS v2 accepted
+PASS bounded change inclusive
+PASS bounded change outside
+PASS sign transition
+PASS zero transition
+PASS nonfinite demand
+PASS TTL inclusive
+PASS TTL +1 rejects
+PASS expired lease zeros dispatch
+PASS same source higher sequence cannot refresh
+PASS new source
+PASS new advice
+PASS deadband
+PASS deadband exit
+PASS reserved reject
+PASS v2 rejected on v1 link
+Link v2: 21/21 passed
+build/host/test_measurement
+PASS measurement chronology, diagnostics mapping, invalid handling (7 checks)
+build/host/test_reference_vectors
+Reference assertions: 145/145 passed
+build/host/test_runtime_timer
+PASS runtime timer: 24 checks (mock operations; not QNX timing evidence)
+build/host/test_schedule_math
+EVG schedule arithmetic: 62 PASS, 0 FAIL
+build/host/test_v093
+PASS 171 v093 assertions
+build/host/test_v0931
+PASS 19796 v0931 assertions
+test_bad_header (__main__.Tests.test_bad_header) ... ok
+test_c_interoperability (__main__.Tests.test_c_interoperability) ... ok
+test_invalid_advisory (__main__.Tests.test_invalid_advisory) ... ok
+test_lengths (__main__.Tests.test_lengths) ... ok
+test_nonfinite (__main__.Tests.test_nonfinite) ... ok
+test_valid (__main__.Tests.test_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK
+{
+  "cases": 10,
+  "checks": 144,
+  "failures": [],
+  "scope": "C operating-point parity only; adapter alignment, not independent mathematical or physical validation"
+}
+{
+  "cases": 5005,
+  "feasible_returned": 4112,
+  "failures": 0,
+  "max_abs_lambda_error": 6.661338147750939e-16,
+  "first_failures": [],
+  "seed": 900,
+  "scope": "Decimal roots+interval oracle, randomized integer coefficients; not exhaustive floating point verification"
+}
+{
+  "cases": 1600,
+  "seed": 9101,
+  "feasible": 904,
+  "oracle_infeasible": 696,
+  "full": 93,
+  "partial": 811,
+  "max_abs_total_error_nm": 8.731149137020111e-11,
+  "max_abs_preference_deviation_error": 3.526165519573965e-07,
+  "final_check_failures": 0,
+  "failures": 0,
+  "first_failures": [],
+  "scope": "Independent Decimal q interval oracle; randomized nominal/custom motor ratios and pack power limits, not exhaustive"
+}

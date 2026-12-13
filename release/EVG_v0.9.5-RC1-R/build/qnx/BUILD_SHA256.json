@@ -1,0 +1,87 @@
+{
+  "scope": "QNX native cross-build",
+  "source_manifest_sha256": "3fc38c0161b67dce8a371e5c3438265668943d22c5347350288e380db8718514",
+  "runtime_variants": true,
+  "binaries": {
+    "test_energy_v090": {
+      "sha256": "6ed12cba4292d5d355222d34f596a559c4aba3a6d054290c190f64b0ab462923",
+      "bytes": 66976
+    },
+    "test_reference_vectors": {
+      "sha256": "d1e16bd7d76d1faca2d5079664bbe50b8de275674f8f6947ca32908174853a29",
+      "bytes": 75192
+    },
+    "test_guardian": {
+      "sha256": "997690ae9dbb393d5c82e0ba0bac6eda9f0da1d6bdafcb09d7a870e2de22841f",
+      "bytes": 62880
+    },
+    "test_guardian_time": {
+      "sha256": "704708448319f27de7c77e8d3b1df56dd1b6b42037b314330944b3a67a82e250",
+      "bytes": 58792
+    },
+    "test_dispatch": {
+      "sha256": "8339b3a258a548b487c6a0880dc469138c75b2901580e38b792f1f25c638a20d",
+      "bytes": 62928
+    },
+    "test_schedule_math": {
+      "sha256": "9f145e2e7fd4d8168000ebf18f62e4ddefec6ae062ea3d1a8d59851125069b73",
+      "bytes": 63000
+    },
+    "test_allocation": {
+      "sha256": "4da8d6358b20c98a9fbc5fabfc93fadb5939f09971db80935b154547574a8f36",
+      "bytes": 67000
+    },
+    "test_link": {
+      "sha256": "d5ee90bc05359c0c8cca101aa4c1d0dcbb950487ebea89e6b422a297dff9d21b",
+      "bytes": 62952
+    },
+    "test_v093": {
+      "sha256": "10e75612194915f1c2cf02dee1093c4d1276bb0e6762733da3c76ce9f2d7503c",
+      "bytes": 62904
+    },
+    "test_v0931": {
+      "sha256": "ec4464eec3c212dccf8aeabd6d79523c3d14c54a87c01f3d02195bf13335d536",
+      "bytes": 58744
+    },
+    "test_link_v2": {
+      "sha256": "fa7381068fcca45fc9b7b6a79189817030ab544ce88ca225b9e308be2bdf52f4",
+      "bytes": 67072
+    },
+    "test_measurement": {
+      "sha256": "7e19021f154f3e9ae07699deb9bcfde2574856c75670e87212d3cbb74332065c",
+      "bytes": 58720
+    },
+    "test_runtime_timer": {
+      "sha256": "7bb552a93ff51c09f90f57f4372a27ae616474f52ad5f426471c719ee3f91172",
+      "bytes": 63992
+    },
+    "evg_qnx_rt_app": {
+      "sha256": "fc13596e6b465b1adf9e6084dfb0a8b36ccc11d691f33b1ee7225f69223aba1c",
+      "bytes": 94104
+    },
+    "evg_energy_compare": {
+      "sha256": "d31f7e6a8e90dbf094864fcdff9eb621f1a0921b3a0724bb37589583ecb66f65",
+      "bytes": 58856
+    },
+    "evg_allocation_compare": {
+      "sha256": "2a0b2c38501113a88aa703874cfbf8fc7f1a51d95956aa36e9942911b55237c5",
+      "bytes": 62976
+    },
+    "evg_dynamic_compare": {
+      "sha256": "c3dca7dedfc829fa1f5ed209b89878e0a22c24487b22f883a589dd8d664d89c3",
+      "bytes": 63160
+    },
+    "evg_journey_compare": {
+      "sha256": "f89815bce959001455743157ab3590de99bd45c3be0b10aa2fb0009d9849e19c",
+      "bytes": 63160
+    },
+    "evg_qnx_rt_app_endurance": {
+      "sha256": "3780dad215f36498a16690302cfb6c253a97649c9c100a4d38e2cd51527a8739",
+      "bytes": 94104
+    },
+    "evg_qnx_rt_app_wake_test": {
+      "sha256": "039f7be75d64a0db31656405224225bc9131184b74102c665089eb776546ba45",
+      "bytes": 94128
+    }
+  }
+}

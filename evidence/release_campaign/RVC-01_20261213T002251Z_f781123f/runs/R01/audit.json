@@ -1,0 +1,69 @@
+{
+  "result": "PASS",
+  "issue_count": 0,
+  "issues": [],
+  "notes": [],
+  "metrics": {
+    "lease": {
+      "pass_": true,
+      "failures": 0,
+      "first_errors": [],
+      "horizon_rejects": 0,
+      "committed_lease_inhibits": 0,
+      "selected_batches": 0,
+      "full_advised_batches": 0,
+      "max_sampled_source_age_ms": 0.0
+    },
+    "energy_balance_error_wh": 4.999947122996673e-10,
+    "timing": {
+      "pass": true,
+      "expected": 2400,
+      "timing_rows": 2400,
+      "batch_rows": 2400,
+      "release_lateness": {
+        "mean_us": 394.44829791666666,
+        "p99_us": 933.198,
+        "p999_us": 1560.006,
+        "max_us": 2578.469
+      },
+      "completion_response": {
+        "mean_us": 445.99792041666666,
+        "p99_us": 988.856,
+        "p999_us": 1603.154,
+        "max_us": 2657.312
+      },
+      "early_wake_retries": 0,
+      "interrupts": 0,
+      "failures": 0,
+      "first_errors": [],
+      "scope": "strict successful-run CSV screen, not proof of actual actuation or worst-case bounds; partial/failed runs must be retained separately"
+    },
+    "allocation": {
+      "mode": 1.0,
+      "fallback_batches": 0.0,
+      "invalid_preference_batches": 0.0,
+      "shortfall_steps": 0.0,
+      "reduced_substeps": 0.0,
+      "max_shortfall_nm": 9.09494701773e-13,
+      "max_authority_excess_nm": 2.27373675443e-13
+    },
+    "energy": {
+      "steps": 24000.0,
+      "net_Wh": 590.222785007,
+      "discharge_Wh": 590.222785007,
+      "recovered_Wh": 0.0,
+      "terminal_Wh": 586.246537927,
+      "motor_loss_Wh": 54.0659601772,
+      "gear_loss_Wh": 15.6654173325,
+      "battery_loss_Wh": 3.9762470798,
+      "wheel_Wh": 506.515160417,
+      "aux_Wh": 10.0
+    },
+    "link": {},
+    "advised_sources": 0,
+    "fallback_batches": 2400,
+    "max_full_batch_source_age_ms": null,
+    "partial_advised_batches": 0
+  },
+  "scope": "sampled software-in-loop evidence; no worst-case or safety-certification claim"
+}

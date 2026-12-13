@@ -1,0 +1,95 @@
+{
+  "result": "PASS",
+  "issue_count": 0,
+  "issues": [],
+  "notes": [],
+  "metrics": {
+    "lease": {
+      "pass_": true,
+      "failures": 0,
+      "first_errors": [],
+      "horizon_rejects": 1,
+      "committed_lease_inhibits": 0,
+      "selected_batches": 2233,
+      "full_advised_batches": 2233,
+      "max_sampled_source_age_ms": 89.796977
+    },
+    "energy_balance_error_wh": 5.600213626166806e-10,
+    "timing": {
+      "pass": true,
+      "expected": 2400,
+      "timing_rows": 2400,
+      "batch_rows": 2400,
+      "release_lateness": {
+        "mean_us": 482.67602,
+        "p99_us": 933.268,
+        "p999_us": 1199.406,
+        "max_us": 1998.586
+      },
+      "completion_response": {
+        "mean_us": 598.8607616666667,
+        "p99_us": 1083.923,
+        "p999_us": 1520.531,
+        "max_us": 2110.06
+      },
+      "early_wake_retries": 0,
+      "interrupts": 0,
+      "failures": 0,
+      "first_errors": [],
+      "scope": "strict successful-run CSV screen, not proof of actual actuation or worst-case bounds; partial/failed runs must be retained separately"
+    },
+    "allocation": {
+      "mode": 3.0,
+      "fallback_batches": 167.0,
+      "invalid_preference_batches": 0.0,
+      "shortfall_steps": 0.0,
+      "reduced_substeps": 0.0,
+      "max_shortfall_nm": 6.8212102633e-13,
+      "max_authority_excess_nm": 2.27373675443e-13
+    },
+    "energy": {
+      "steps": 24000.0,
+      "net_Wh": 588.951571146,
+      "discharge_Wh": 588.951571146,
+      "recovered_Wh": 0.0,
+      "terminal_Wh": 584.995933713,
+      "motor_loss_Wh": 52.8153559629,
+      "gear_loss_Wh": 15.6654173325,
+      "battery_loss_Wh": 3.95563743304,
+      "wheel_Wh": 506.515160417,
+      "aux_Wh": 10.0
+    },
+    "link": {
+      "sent": 480.0,
+      "send_failed": 0.0,
+      "received": 446.0,
+      "accepted": 446.0,
+      "rejected": 0.0,
+      "rx_errors": 0.0,
+      "budget_hits": 0.0,
+      "valid_batches": 2233.0,
+      "expired_steps": 0.0
+    },
+    "advised_sources": 446,
+    "fallback_batches": 167,
+    "max_full_batch_source_age_ms": 89.796977,
+    "partial_advised_batches": 0,
+    "restart_gap_slots": 175,
+    "restart_events": [
+      {
+        "event": "kill",
+        "pid": 32608,
+        "exit": 1,
+        "last_source": 1001,
+        "host_monotonic_ns": 35725937000000
+      },
+      {
+        "event": "restart",
+        "pid": 30744,
+        "first_source": 1176,
+        "host_monotonic_ns": 35727640000000
+      }
+    ]
+  },
+  "scope": "sampled software-in-loop evidence; no worst-case or safety-certification claim"
+}

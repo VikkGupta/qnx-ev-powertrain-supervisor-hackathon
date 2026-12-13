@@ -1,0 +1,57 @@
+( /data/evg_rc1r_admin/test_link_v2 2>&1 ); rc=$?; printf "\nRC1R_DONE_778d76afcf3a450307fab180:%s\n" "$rc"
+PASS v2 encode
+PASS reject same model measurement timestamp
+PASS reject nonfinite
+PASS source ring record
+PASS v1 not accepted on v2 link
+PASS v2 accepted
+PASS bounded change inclusive
+PASS bounded change outside
+PASS sign transition
+PASS zero transition
+PASS nonfinite demand
+PASS TTL inclusive
+PASS TTL +1 rejects
+PASS expired lease zeros dispatch
+PASS same source higher sequence cannot refresh
+PASS new source
+PASS new advice
+PASS deadband
+PASS deadband exit
+PASS reserved reject
+PASS v2 rejected on v1 link
+PASS slot end TTL equality
+PASS slot end TTL plus one
+PASS T02 17us lease remaining
+PASS decision at slot end
+PASS already expired absent
+PASS no renewal of stored lease
+PASS decision before release
+PASS zero period
+PASS incompatible demand
+PASS null link clears output
+PASS future receipt
+PASS inverted timestamps
+PASS infeasible advice
+PASS slot arithmetic overflow
+PASS near uint64 valid subtraction
+PASS v1 exact-demand valid horizon
+PASS v1 mismatch
+PASS 1100 age points against independent arithmetic
+PASS reproducer plant init
+PASS reproducer scheduled slot
+PASS legacy selects near expiry
+PASS legacy expiry zeroes command
+PASS RC1 selects absent fallback
+PASS real allocator fallback preserves feasible 700Nm
+PASS fallback survives former expiry point
+PASS deadline still stops fallback
+PASS recorded T02 legacy admission
+PASS recorded T02 RC1 rejection
+PASS recorded T02 slot snapshot
+PASS T02 feasible fallback with recorded command and speed
+PASS T02 replay of last sampled dispatch
+Link v2: 52/52 passed
+
+RC1R_DONE_778d76afcf3a450307fab180:0
+# 

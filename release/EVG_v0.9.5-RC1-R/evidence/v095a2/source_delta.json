@@ -1,0 +1,29 @@
+{
+  "changed_original_files": [
+    "README.md",
+    "integration/adaptive_jev/supervisor.py",
+    "integration/jev_udp_adapter.py",
+    "scripts/run_live_v095a1.py",
+    "scripts/run_v094.py"
+  ],
+  "new_files": [
+    "config/estimator_config_v095.json",
+    "docs/VERIFICATION_v095a2.md",
+    "evidence/v095a2/audit.json",
+    "evidence/v095a2/build_host.txt",
+    "evidence/v095a2/comparison.csv",
+    "evidence/v095a2/live_link_audit.json",
+    "evidence/v095a2/live_timing_audit.json",
+    "evidence/v095a2/mutations.txt",
+    "evidence/v095a2/regression.txt",
+    "evidence/v095a2/tests_final.txt",
+    "evidence/v095a2/tests_initial.txt",
+    "integration/adaptive_jev/estimator_v095.py",
+    "scripts/check_v095a2.py",
+    "scripts/run_campaign_v095a2.py",
+    "scripts/verify_mutations_v095a2.py",
+    "tests/test_v095a2.py"
+  ],
+  "missing": [],
+  "C_and_person_b_unchanged": true
+}

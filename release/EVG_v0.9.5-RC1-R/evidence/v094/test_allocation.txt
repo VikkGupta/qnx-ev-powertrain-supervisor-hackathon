@@ -1,0 +1,42 @@
+PASS initialize
+PASS wheel conversion full
+PASS pure allocation
+PASS fallback absent
+PASS invalid beta fallback
+PASS out of range fallback
+PASS infeasible advice fallback
+PASS endpoint zero front
+PASS endpoint zero rear
+PASS invalid demand
+PASS invalid history
+PASS invalid friction
+PASS startup slew cap
+PASS coordinated transfer
+PASS falling demand
+PASS reverse first zero
+PASS regen wheel conversion
+PASS zero demand
+PASS huge demand bounded
+PASS asymmetric physical cap
+PASS high speed power cap
+PASS low friction cap
+PASS mandatory SOC inhibit
+PASS hot fixed load infeasible
+PASS joint battery propulsion
+PASS final physically feasible
+PASS joint battery regen
+PASS fixed load infeasible
+PASS regen supplies fixed load
+PASS disconnected split left
+PASS disconnected split right
+PASS edge root regression
+PASS final rejects authority cap
+PASS final rejects demand excess
+PASS final rejects sign
+PASS final rejects slew
+PASS final only reduces physical demand
+PASS guardian coordinated and history unchanged
+PASS guardian replay rejection
+PASS guardian late zero
+PASS demo schedule constant transfer demand
+41/41 allocation assertions passed

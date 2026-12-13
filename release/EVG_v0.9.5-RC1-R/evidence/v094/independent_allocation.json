@@ -1,0 +1,14 @@
+{
+  "cases": 1600,
+  "seed": 9101,
+  "feasible": 904,
+  "oracle_infeasible": 696,
+  "full": 93,
+  "partial": 811,
+  "max_abs_total_error_nm": 8.731149137020111e-11,
+  "max_abs_preference_deviation_error": 3.526165519573965e-07,
+  "final_check_failures": 0,
+  "failures": 0,
+  "first_failures": [],
+  "scope": "Independent Decimal q interval oracle; randomized nominal/custom motor ratios and pack power limits, not exhaustive"
+}

@@ -1,80 +1,42 @@
-﻿# EV Powertrain Supervisor
+# EVG–JEV | EV Powertrain Supervisor
 
-**QNX Global Hackathon — initial Person B contribution snapshot**
+QNX Global Hackathon — integrated release v0.9.5-RC1-R. **AI for intelligence. QNX for control.**
 
-This repository is being prepared as the clean submission repository
-for the EV Powertrain Supervisor project.
+EVG is the independently authoritative C supervisor running natively in QNX 8.0 x86_64; JEV is a Python advisory estimator and energy-aware torque-split optimizer on the Windows host. The synthetic dual-motor vehicle plant integrates at 1 ms; EVG schedules at 100 Hz with strict fail-stop. JEV cannot directly command the plant.
 
-It is not yet the final integrated release.
+## Final measured results
 
-## Project concept
+| Result | Evidence |
+|---|---|
+| 21/21 release jobs passed | 20 full-duration, 1 intentional fail-stop |
+| 180 s integrated endurance | 18,000 control cycles, 99.9667% advised steps |
+| 12 invalid-advice fault categories | R04.01–R04.12 |
+| 0.2223% lower chemical energy | R01 vs R02, matched simulated scenario |
+| Constraint enforcement, lease, restart, dropout, measurement faults | R03, R05–R07, R09–R10 |
 
-The intended system combines:
+[Current release status and limitations](docs/RELEASE_STATUS.md) · [Final evidence](evidence/release_campaign/RVC-01_20261213T002251Z_f781123f/README.md) · [Replay data](studio/replay/)
 
-- JEV: a Python-based energy-management advisor that estimates motor
-  losses and recommends an energy-aware front/rear torque split.
-- EVG: an independently authoritative supervisor intended to run
-  on QNX and retain final execution authority.
+## Repository layout
 
-JEV recommendations are advisory. They do not directly command
-the vehicle actuators.
+- `release/EVG_v0.9.5-RC1-R/`: pinned integrated C/Python source, configuration, tests, historical baseline material, V6 coordinator and QNX application cross-builds. The 311-file source manifest is preserved verbatim.
+- `release/RVC-01-KA/`: exact campaign orchestration scripts plus tests and documentation.
+- `evidence/release_campaign/RVC-01_20261213T002251Z_f781123f/`: selected final traces, audit reports, metrics, provenance.
+- `studio/replay/`: four full-resolution recorded replay datasets, not a live dashboard.
+- `jev/optimizer/` and `tests/jev/`: original contributor snapshot retained for attribution and component tests. Older reserved directories are not the integrated runtime.
 
-## Current repository contents
+## Local verification
 
-The initial snapshot contains Person B's optimizer contribution:
-
-- Original bounded-grid torque-split optimizer.
-- Faster optimizer candidate.
-- Supporting motor-loss and battery models.
-- Optimizer parity tests.
-- Component-level verification documentation.
-
-See [JEV optimizer documentation](jev/optimizer/README.md).
-
-## Verification status
-
-The copied optimizer component passed 13 tests in the new repository
-using Python 3.14.6 and pytest 9.0.3 on Windows.
-
-These tests establish component-level behaviour against the reference
-implementation for the cases covered. They do not establish final
-integrated JEV performance or QNX runtime verification.
-
-## Pending work
-
-The following remains pending before a final joint release:
-
-- Person A's final EVG/QNX implementation and integration.
-- Final shared protocol and advisor integration verification.
-- QNX build, deployment and runtime instructions.
-- Joint closed-loop and fault testing.
-- Final Studio demonstration.
-- Final release-campaign evidence.
-
-Empty directories in the repository are reserved for these future
-contributions. They must not be interpreted as completed functionality.
-
-## Build and testing
-
-Python 3.10 or later is required.
-
-Install development dependencies:
+From repository root, PowerShell with Python 3.12:
 
 ```powershell
-python -m pip install -r requirements-dev.txt
+$env:RVC01_ROOT = (Resolve-Path .\release\EVG_v0.9.5-RC1-R).Path
+py -3.12 -B .\release\RVC-01-KA\scripts\release\run_rvc01.py --local-check
+py -3.12 -B -m unittest discover -s .\release\RVC-01-KA\tests\release -v
+py -3.12 -B .\scripts\verify\verify_submission.py
 ```
 
-Run the current optimizer tests:
+For QNX cross-build and deployment, see [frozen runbook](release/EVG_v0.9.5-RC1-R/START_HERE_RC1R.md) and [campaign README](release/RVC-01-KA/README.md); set up the expected target, network and local profile. Historical status wording in the immutable release predates native verification. Do not rebuild into the pinned build folder if reproducing exact binaries. QNX SDP is not included.
 
-```powershell
-python -m pytest tests/jev/test_fast_optimizer.py -v
-```
+## Attribution and scope
 
-## Limitations
-
-The current optimizer contribution uses provisional battery and
-synthetic motor-loss models. It is not evidence of physical-vehicle
-or hardware-in-the-loop validation.
-
-The complete QNX and JEV system has not yet been accepted as the
-final integrated submission release.
+Existing contributor code and licence notices are retained. The final submission is a synthetic-plant research demonstrator, not a road-ready controller. The dashboard UI and final video are pending. See [limitations](docs/RELEASE_STATUS.md).

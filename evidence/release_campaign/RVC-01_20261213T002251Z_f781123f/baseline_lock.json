@@ -1,0 +1,171 @@
+{
+  "advisor_dependencies": {
+    "config/driving_scenarios.json": "e701942ded5386e0955424e962567f7865bc99a5337267fec78279089b7bd94f",
+    "config/estimator_config.json": "4aadb0223bc18e22b712d388b7046a821cf4850fe1e6395a90094f00503f26d5",
+    "config/estimator_config_v095.json": "9bcd1d0a4abb56aed5f2d1efa5a9917ef3151a19cbb49f0eb32443b288d56881",
+    "config/extended_journeys.json": "d7c9f48675c8b3321bad17c9f07711f7a78521b1da1a77e8f9f900cdc0ef5deb",
+    "config/measurement_faults.json": "c94c688b5f355a2ab4ff78c01f0f1aea442e21bd5638a751749c725f6167a6f5",
+    "config/model.json": "df0c748355970f6d7e641e910b36e78e1ba2f126a9860e6e779020f216e74449",
+    "config/uncertainty_bounds.json": "0e2c645e0c2230b53023aee68abc2b13955a2cd8346d6ef2109400d8d2b596e2",
+    "integration/adaptive_jev/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "integration/adaptive_jev/estimator.py": "a0eb5e8ad88ced51238518559686c59a1300520ac92406e5bbbdba19e787ad52",
+    "integration/adaptive_jev/estimator_v095.py": "0b3002a15a95b5017de4cdee692e6becd489c1650b52c690c32cfcac6bdd0dd5",
+    "integration/adaptive_jev/measurement_faults.py": "21c492dbb16d5248b008fe6a36a27e7710ea356af1fa0c7ac9282995d61625d1",
+    "integration/adaptive_jev/observation.py": "caefcdced3ef235168a3364f4c64eac07fc1fc825e93e25ed29f22adbbdb1f88",
+    "integration/adaptive_jev/predictor.py": "2a59e3909335820953f848c121be700e8a34e7156ad33368fd8450f7f3d142ee",
+    "integration/adaptive_jev/supervisor.py": "215dea5247ee5def8caaf3597c6852993fb9a359672a071c49967333a04bd6cf",
+    "integration/check_live_trace.py": "b32ead9d10fd3d7760514505556336913771ef5aaf28f2b720988d0a10503cc7",
+    "integration/check_model_parity.py": "33837813edd2a03f8484c7b8d66b61fcca9d6e11eb42af10b5fcfe680e3a40b1",
+    "integration/fault_peer.py": "f559cafcbb25cf217d2d70173582766a22f89993aea2e75d7329ca26014dcba3",
+    "integration/jev_udp_adapter.py": "62d7028665f2412f68a48eaceb9f9e28f964c12ef1ac39bcc332d7b18b6939fc",
+    "integration/jev_v095_b/README.md": "0c42c25cc6fd5e6750cf8b7f5995e7207e0ca2da4fcac64b4f9295def8175158",
+    "integration/jev_v095_b/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "integration/jev_v095_b/optimizer.py": "9ad023cd47aab19e4e41f6df2a7e95daed2ec11a9e254c18e1659852f0daccfd",
+    "integration/person_b/LICENSE": "ff29e3f4f0e37a1f86318b1efab5d18bfc02fa3daa37ce17fa3762c2d1882440",
+    "integration/person_b/README.md": "2c784b130c13e7880cfe68a55fc4d1238ef4c76fc165981b4ca13d1565ee9c01",
+    "integration/person_b/data/legacy_ev14/reference/v044_host_reference.csv": "cfe2d049073d34671d20f592b076f5164397f2b58decf52393c1bd5ccc51b5a5",
+    "integration/person_b/scripts/jev_v08/README.md": "57c5f5c45efa07c3281e4bd83ef9e8914e5cb08d8b4802148a57ddc3d5fe63a1",
+    "integration/person_b/scripts/jev_v08/analyze_jev_inputs.py": "34ef77a1e87712a352db93d62046ba64ce1fded281cf1f9282af408fdeeee662",
+    "integration/person_b/scripts/jev_v08/decision_point_filter.py": "1d0cca2bcf25e03d0cdd5ed818e4e9f5b5abd0de74eed0bf0f1fdafb51a79c7d",
+    "integration/person_b/scripts/jev_v08/feature_extraction.py": "5082a37976aff12d6946f6a10fa75d40d207db663e654dce36b645400d7facb3",
+    "integration/person_b/scripts/jev_v08/input_validation.py": "a8d66ca0c4af6f55ab51236525f0479d8379510b8954a7f8b226de4b19d9d3e7",
+    "integration/person_b/scripts/jev_v08/inspect_v08_traces.py": "9d7415bfbc3f67a0496bcce220a40a65a5b6b92f2bb461f3c7e47b78ccbccb06",
+    "integration/person_b/scripts/jev_v08/parameter_config.py": "0e1d3662a3f70e9c22bfdb0dea6c241be9af482e1429aa561d018ed6e984d23d",
+    "integration/person_b/scripts/jev_v08/parse_v08_traces.py": "81925cf6423c7979f2f632a9491c0b59c1da006ef94f481981fb88542d7afc5b",
+    "integration/person_b/scripts/jev_v08/process_jev_features.py": "6291fb9087022f4c689409b3d03488db584e09d836fe61c0c03a17662b0c5c6e",
+    "integration/person_b/scripts/jev_v08/validate_v08_trace_quality.py": "48c1174ed858e4bb6e09e42b2cc03070d09b82586a29fb2b574cc118685b6b6d",
+    "integration/person_b/scripts/jev_v09/__init__.py": "1cd657fbbe153cbc1762e5de8a3f0a22ea8d6f4093911defe9131ecde6e206cc",
+    "integration/person_b/scripts/jev_v09/battery_model.py": "4eea365d72588b6eec074ee448f6903e7ca19e660ba00b65841be738ada3de44",
+    "integration/person_b/scripts/jev_v09/benchmark_torque_split_optimizer.py": "21c515ff00926f33751b49ffa12a655eb4f842bb0f7713842fad1b84089c7490",
+    "integration/person_b/scripts/jev_v09/causal_history.py": "ddb254b44e7ba237a69145a6fe2de80a18cdae6382f52be21a9e47f6c81c66c4",
+    "integration/person_b/scripts/jev_v09/compare_optimizer_modes.py": "397acdd8de382330edac457990b6d10a43d318df362bf89a9d1ff098c27fa5cf",
+    "integration/person_b/scripts/jev_v09/motor_loss.py": "290e10e7ad58df78aa42eba06fdb76e88e3b539396881fae7dbb376150c8cbd8",
+    "integration/person_b/scripts/jev_v09/process_jev_features.py": "cf0d6e25221c465e4120da5a3b4907a70f353363dc4fc19aec4a331ba9fdb9e1",
+    "integration/person_b/scripts/jev_v09/torque_split_optimizer.py": "262c337eb734558e5d3003567350913d2938e7afbfd06ca4d567b22ecff0565d",
+    "integration/person_b/scripts/legacy_ev14/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "integration/person_b/scripts/legacy_ev14/compare_scenario_features.py": "5ec4fd15cc656dbb9155372ff2a5045d3f5ccd3089a90ad789c1002811128fe4",
+    "integration/person_b/scripts/legacy_ev14/compare_scenario_segments.py": "d763fca7a1c6b67aa1033eae958ed502b6601e9f104ed6a97b02c508fc5884dd",
+    "integration/person_b/scripts/legacy_ev14/evaluate_features.py": "8c3832876d25f0cc66b05cfc4f02c22dfc4f8f75f5d1614a0edd1772af84a5af",
+    "integration/person_b/scripts/legacy_ev14/feature_extraction.py": "1b3a36544a13bd9c338e4c939b3c7033b39041a53dbbcba7b29f722fa8ddb107",
+    "integration/person_b/scripts/legacy_ev14/generate_synthetic_scenarios.py": "39b4afc3b4b5867c7a08f5cfb87663efc8fd924c5528ab1fea66cec4866f037f",
+    "integration/person_b/scripts/legacy_ev14/inspect_telemetry.py": "af77db387fe500054749c2c3edd8e67993be8d6a00aef2e0c010ba3d42acb62c",
+    "integration/person_b/scripts/legacy_ev14/plot_scenario_comparison.py": "e811af69b66ea99d79eb13e9e2ba5614f740a20df077dd8f8cedd72d6386c30d",
+    "integration/person_b/scripts/legacy_ev14/process_scenario_features.py": "f34ff134cc733783b53bd8522d6d182e0af9c5fd9428474aeaaaaca4273dfb44",
+    "integration/person_b/scripts/legacy_ev14/summarize_telemetry.py": "0d440cd774b2efbe65065329b04d25951f2964e5c2fff264a656c233266e3390",
+    "integration/person_b/scripts/legacy_ev14/telemetry_io.py": "689b14d06c024c3489a45eb5d3ba2979c51dd8bb965306d6d0bd465cc45272f7",
+    "integration/person_b/scripts/legacy_ev14/validate_telemetry.py": "60777d1f0946dc0ca89b6cc429efe6a2d29ba6ecdb2e6b6376ab7c22e2b6d286",
+    "integration/person_b/scripts/legacy_ev14/verify_signal_dictionary.py": "fed3b52e240033d7a721628f557f83181b836b6063a99788492545f39c8363ac",
+    "integration/person_b/tests/jev_v08/README.md": "02bf8c28837b0543471799654d3958a218aeec83ff4431a2f21435ed2cb758d2",
+    "integration/person_b/tests/jev_v08/test_decision_point_filter.py": "7a67268d84dde8dffb37cc9f53517e3118f61fc02d4ff409e2eadf5c74be728f",
+    "integration/person_b/tests/jev_v08/test_feature_extraction.py": "0030f865a9c1ec9b90093ac99d34d83a1f8ad04eb5c61923955c5668dac88271",
+    "integration/person_b/tests/jev_v08/test_input_validation.py": "1bc349841dd47f5400b482c11c747b1830f02f0f93b330f90d6eba96e58bc9c9",
+    "integration/person_b/tests/jev_v08/test_process_jev_features.py": "b306f31f40247b26a5b478918a537d9d3fa332fe0020b4a857a2df4788153066",
+    "integration/person_b/tests/jev_v08/test_v08_trace_parser.py": "16754a41bd617734a9b4c96fc533cbf91bdcece0a66830454591446659db6af5",
+    "integration/person_b/tests/jev_v08/test_v08_trace_quality.py": "98a8ebc37242d16829ea88496ba988e16f2200279bd6afb7e38b5845a9b8a036",
+    "integration/person_b/tests/jev_v09/__init__.py": "625cb09f7be5691ed9d735d17d3c83fc24d3bcd6505b1d05fd3c163fe22e0d75",
+    "integration/person_b/tests/jev_v09/test_battery_aware_optimizer.py": "a0cf7fda9769b9224eaf58ce095f2c425835561b333d443eb13f0e45c8e83fc6",
+    "integration/person_b/tests/jev_v09/test_battery_model.py": "be60e584295708afc83936cc127f5d19c5d9f54ca5692a8a91c7fd894bad7a28",
+    "integration/person_b/tests/jev_v09/test_causal_history.py": "1577a18ded08bcbbdeb313c4764ae807800dd4ce10967d078906276ffe14c09d",
+    "integration/person_b/tests/jev_v09/test_motor_loss.py": "1e403793e1cab10453fe33deeb1688620b711f7276927953908bce72a3b7a7f7",
+    "integration/person_b/tests/jev_v09/test_optimizer_mode_comparison.py": "a3c039c89ca932adebaf0b5acdc39dd29dc06cf630267836f780ce5d93f28899",
+    "integration/person_b/tests/jev_v09/test_optimizer_verification.py": "a91d54e6ffbbf9e11750c625bb2b58909cd40e577d1040c882c1153f35669cca",
+    "integration/person_b/tests/jev_v09/test_process_jev_features.py": "d0fe9e5331e189e670722fe10133a3a66288a70f07cb4366cf4a9d5350a8d456",
+    "integration/person_b/tests/jev_v09/test_torque_split_optimizer.py": "fcb2ea4a9f4b034b6b191206d3fd6faaaa11829cdeee7ed2890c94dd9439b592",
+    "integration/person_b/tests/legacy_ev14/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "integration/person_b/tests/legacy_ev14/test_feature_extraction.py": "bf94ca3ff640c2d1ac8b1004dd8bfec10ddc9f3c047695ece97e7e73da814750",
+    "integration/person_b/tests/legacy_ev14/test_synthetic_scenarios.py": "e92a5c6c1d9b333df7405645f2acf5902c10a92e18060d707b63391db5fa9693",
+    "integration/person_b/tests/legacy_ev14/test_telemetry_io.py": "4a6a4e5caa09f48c13a122b882796030ebdaaacd10856788bda2668ef3b60dbd",
+    "integration/person_b/tests/legacy_ev14/test_temporal_features.py": "1c49a0ab863353595fde917652568d1369eaec3e9c6c8c83b10b046b96e7e9c8",
+    "integration/protocol.py": "e125988b5e72d12645b0bec1e786c8cae51e0a9f5b3f8d1400e3211bee53de4e",
+    "integration/run_fault_campaign.py": "c97f2098d8c4c92fb5f6b8172d738191be6546e414237e3875ff8b30e5220f68",
+    "integration/run_host_campaign.py": "b7f5354d4757c178f59a9d9dd3e2ef2a31b76e8383d09ef3f2632dc76d1a51fd",
+    "integration/shared_model.py": "62ea4397c07325fb7d3e37ad7ed029e05b934ce767df8b6b1723df50dd0136a7",
+    "integration/test_link_mutations.py": "c36bee6b64f76bf79b4dca68712f92d548792f98112f44559b62e7d7f2f2c72a",
+    "integration/test_link_v2_mutations.py": "5c604380b81b456444842a4593dd9980e657e222f8eecbaeff4d11c3449f8134",
+    "integration/test_protocol.py": "8bafe8bc820a5e5121b39287ad01c78dfcda1eb408a0dc1fe2cb11997526268c",
+    "scripts/rc1r/fault_peer_v2.py": "b38517f0662f9c63e155f955e82f2e7364dd8ab7572edc0d5202c45967736bc6",
+    "scripts/rc1r/host_smoke.py": "a4ff23edb8beb34a0a434e3cd2912827f431e6c6911d1d3325c50218f5d49762",
+    "scripts/rc1r/lease_audit.py": "bc731137c95c7a75fe063a59aaca814afd44155f6a0bb1701bf69c08d85da4f9",
+    "scripts/rc1r/regression.py": "482be2411fb4411376187ef3fb7748cef354c285f6cef61b1a3f55e7f4acff74",
+    "scripts/rc1r/target_tests.py": "836cdd2545d4b84e97e58ca302315ff81866be117b48777324a9f678346a1203",
+    "scripts/rc1r/verify_lease_mutations.py": "840219c7dd0768b3a075d465870868e8778021c3a45bdec112a9ff76e18a5bd5"
+  },
+  "build_manifest": {
+    "bytes": 3040,
+    "sha256": "e2b405cb8dbf19ecfd983961b76870ec5c2ffd0f819077e058ca8308c449f82f"
+  },
+  "local_binaries": {
+    "evg_qnx_rt_app": {
+      "bytes": 94104,
+      "sha256": "fc13596e6b465b1adf9e6084dfb0a8b36ccc11d691f33b1ee7225f69223aba1c"
+    },
+    "evg_qnx_rt_app_endurance": {
+      "bytes": 94104,
+      "sha256": "3780dad215f36498a16690302cfb6c253a97649c9c100a4d38e2cd51527a8739"
+    },
+    "evg_qnx_rt_app_wake_test": {
+      "bytes": 94128,
+      "sha256": "039f7be75d64a0db31656405224225bc9131184b74102c665089eb776546ba45"
+    },
+    "test_link_v2": {
+      "bytes": 67072,
+      "sha256": "fa7381068fcca45fc9b7b6a79189817030ab544ce88ca225b9e308be2bdf52f4"
+    },
+    "test_measurement": {
+      "bytes": 58720,
+      "sha256": "7e19021f154f3e9ae07699deb9bcfde2574856c75670e87212d3cbb74332065c"
+    },
+    "test_runtime_timer": {
+      "bytes": 63992,
+      "sha256": "7bb552a93ff51c09f90f57f4372a27ae616474f52ad5f426471c719ee3f91172"
+    },
+    "test_v0931": {
+      "bytes": 58744,
+      "sha256": "ec4464eec3c212dccf8aeabd6d79523c3d14c54a87c01f3d02195bf13335d536"
+    }
+  },
+  "orchestration_sha256": {
+    "audit_rvc01.py": "01b628ee7fe88a1105c7397d38b0ca7575dd1b87f97f8719d8da127b46cc7ab9",
+    "custody_rvc01.py": "9a96114ae1f8c4c0614164c9008046b9d101586ffff55dfe40234025f403b137",
+    "evidence_rvc01.py": "585540cbaeea4ff4bb08b424e10a5b195f88e1da8791fa77cdd90aea5fe830c6",
+    "export_studio_rvc01.py": "e7b72bde4072ab3e438c77ea23b518b3b83d2e7f1b9a90c2f5eab6d4627b9fc1",
+    "keepalive_rvc01.py": "769083b76786d93561739f821b95ee8ffdd2ac2af3a152ea7ec176daea52b0fe",
+    "run_rvc01.py": "5fc7ed15b3cf6db4edd1cf75c7d5eef63c983f32e66a825236b4085cf962c214",
+    "rvc01.py": "9ed1d12e5079b5cf098cb556da3d31d0444c5685b5b2cdc362727a3eaf7e65fe",
+    "verify_rvc01.py": "6c6d1c094074fb0c2a6252c8a229b470b882d33263bb629cd19ae9a4801418fc"
+  },
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "remote_binaries": {
+    "evg_qnx_rt_app": {
+      "bytes": 94104,
+      "sha256": "fc13596e6b465b1adf9e6084dfb0a8b36ccc11d691f33b1ee7225f69223aba1c"
+    },
+    "evg_qnx_rt_app_endurance": {
+      "bytes": 94104,
+      "sha256": "3780dad215f36498a16690302cfb6c253a97649c9c100a4d38e2cd51527a8739"
+    },
+    "evg_qnx_rt_app_wake_test": {
+      "bytes": 94128,
+      "sha256": "039f7be75d64a0db31656405224225bc9131184b74102c665089eb776546ba45"
+    },
+    "test_link_v2": {
+      "bytes": 67072,
+      "sha256": "fa7381068fcca45fc9b7b6a79189817030ab544ce88ca225b9e308be2bdf52f4"
+    },
+    "test_measurement": {
+      "bytes": 58720,
+      "sha256": "7e19021f154f3e9ae07699deb9bcfde2574856c75670e87212d3cbb74332065c"
+    },
+    "test_runtime_timer": {
+      "bytes": 63992,
+      "sha256": "7bb552a93ff51c09f90f57f4372a27ae616474f52ad5f426471c719ee3f91172"
+    },
+    "test_v0931": {
+      "bytes": 58744,
+      "sha256": "ec4464eec3c212dccf8aeabd6d79523c3d14c54a87c01f3d02195bf13335d536"
+    }
+  },
+  "source_files": 311,
+  "source_manifest_sha256": "3fc38c0161b67dce8a371e5c3438265668943d22c5347350288e380db8718514",
+  "v6_sha256": "0a37442af078e8974a2920fd03ba8282e477760d2b81b1159b7a1fcc9245792e"
+}

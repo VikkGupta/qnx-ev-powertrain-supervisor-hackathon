@@ -1,0 +1,41 @@
+{
+  "result": "PASS",
+  "issues": [],
+  "metrics": {
+    "prefix": {
+      "pass": true,
+      "expected": 100,
+      "timing_rows": 100,
+      "batch_rows": 100,
+      "release_lateness": {
+        "mean_us": 397.92199,
+        "p99_us": 1086.589,
+        "p999_us": 1198.357,
+        "max_us": 1198.357
+      },
+      "completion_response": {
+        "mean_us": 451.87155,
+        "p99_us": 1143.943,
+        "p999_us": 1257.557,
+        "max_us": 1257.557
+      },
+      "early_wake_retries": 0,
+      "interrupts": 0,
+      "failures": 0,
+      "first_errors": [],
+      "scope": "strict successful-run CSV screen, not proof of actual actuation or worst-case bounds; partial/failed runs must be retained separately"
+    },
+    "lease": {
+      "pass_": true,
+      "failures": 0,
+      "first_errors": [],
+      "horizon_rejects": 0,
+      "committed_lease_inhibits": 0,
+      "selected_batches": 0,
+      "full_advised_batches": 0,
+      "max_sampled_source_age_ms": 0.0
+    },
+    "exit": 2
+  },
+  "scope": "separately built fault-injection binary; not production binary"
+}

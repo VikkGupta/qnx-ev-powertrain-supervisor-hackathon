@@ -1,0 +1,14 @@
+test_causal_prefix (__main__.A2Tests.test_causal_prefix) ... ok
+test_change_confirmation (__main__.A2Tests.test_change_confirmation) ... ok
+test_config_selection (__main__.A2Tests.test_config_selection) ... ok
+test_fault_abstention (__main__.A2Tests.test_fault_abstention) ... ok
+test_invalid_and_duplicate (__main__.A2Tests.test_invalid_and_duplicate) ... ok
+test_invalid_then_low_excitation (__main__.A2Tests.test_invalid_then_low_excitation) ... ok
+test_noise_and_bounds (__main__.A2Tests.test_noise_and_bounds) ... ok
+test_per_axle_policy (__main__.A2Tests.test_per_axle_policy) ... ok
+test_retention_and_decay (__main__.A2Tests.test_retention_and_decay) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.026s
+
+OK

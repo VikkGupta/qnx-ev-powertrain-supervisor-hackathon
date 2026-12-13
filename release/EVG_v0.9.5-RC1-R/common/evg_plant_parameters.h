@@ -1,0 +1,15 @@
+#ifndef EVG_PLANT_PARAMETERS_H
+#define EVG_PLANT_PARAMETERS_H
+/* Shared indexing of unchanged 56-slot parameter vector. */
+enum {
+    P_M=0, P_IZ, P_A, P_B, P_L, P_RW, P_G, P_RHO_AIR, P_CDA, P_CRR,
+    P_CF, P_CR, P_IF, P_IR, P_ETA_GEAR, P_TPK_F, P_TREGEN_F, P_PPK_F,
+    P_WMAX_F, P_ETA_MOT_F, P_ETA_REG_F, P_TPK_R, P_TREGEN_R, P_PPK_R,
+    P_WMAX_R, P_ETA_MOT_R, P_ETA_REG_R, P_OCV0, P_OCV50, P_OCV100,
+    P_Q_AH, P_R25, P_R_TEMP_COEFF, P_IDIS_MAX, P_ICHG_MAX, P_PDIS_MAX,
+    P_PCHG_MAX, P_CTH, P_UA, P_TAMB, P_PAUX, P_SOC_MIN, P_SOC_MAX,
+    P_T_DERATE, P_T_SAFE, P_V_NOM, P_VX_MIN, P_STEER_MAX, P_MU_MIN,
+    P_MU_MAX, P_GRADE_MAX, P_T_MIN, P_T_MAX, P_VX_MAX, P_VY_ABS_MAX,
+    P_YAW_ABS_MAX
+};
+#endif

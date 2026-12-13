@@ -1,0 +1,5 @@
+( /data/evg_rc1r_admin/test_runtime_timer 2>&1 ); rc=$?; printf "\nRC1R_DONE_1d27920cdf04c9d792415924:%s\n" "$rc"
+PASS runtime timer: 24 checks (mock operations; not QNX timing evidence)
+
+RC1R_DONE_1d27920cdf04c9d792415924:0
+# 

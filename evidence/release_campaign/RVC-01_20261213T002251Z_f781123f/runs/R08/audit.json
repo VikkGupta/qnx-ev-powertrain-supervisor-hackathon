@@ -1,0 +1,84 @@
+{
+  "result": "PASS",
+  "issue_count": 0,
+  "issues": [],
+  "notes": [],
+  "metrics": {
+    "lease": {
+      "pass_": true,
+      "failures": 0,
+      "first_errors": [],
+      "horizon_rejects": 0,
+      "committed_lease_inhibits": 0,
+      "selected_batches": 17994,
+      "full_advised_batches": 17994,
+      "max_sampled_source_age_ms": 70.357027
+    },
+    "energy_balance_error_wh": 1.8997070583282039e-10,
+    "timing": {
+      "pass": true,
+      "expected": 18000,
+      "timing_rows": 18000,
+      "batch_rows": 18000,
+      "release_lateness": {
+        "mean_us": 407.4303399444444,
+        "p99_us": 928.017,
+        "p999_us": 1157.171,
+        "max_us": 8907.266
+      },
+      "completion_response": {
+        "mean_us": 522.2251692777778,
+        "p99_us": 1073.544,
+        "p999_us": 1395.627,
+        "max_us": 8999.857
+      },
+      "early_wake_retries": 0,
+      "interrupts": 0,
+      "failures": 0,
+      "first_errors": [],
+      "scope": "strict successful-run CSV screen, not proof of actual actuation or worst-case bounds; partial/failed runs must be retained separately"
+    },
+    "allocation": {
+      "mode": 3.0,
+      "fallback_batches": 6.0,
+      "invalid_preference_batches": 0.0,
+      "shortfall_steps": 80.0,
+      "reduced_substeps": 0.0,
+      "max_shortfall_nm": 431.291350785,
+      "max_authority_excess_nm": 1.13686837722e-13
+    },
+    "energy": {
+      "steps": 180000.0,
+      "net_Wh": 960.635721881,
+      "discharge_Wh": 1062.5209467,
+      "recovered_Wh": 101.88522482,
+      "terminal_Wh": 957.84678841,
+      "motor_loss_Wh": 269.582140721,
+      "gear_loss_Wh": 34.2239237285,
+      "battery_loss_Wh": 2.78893347131,
+      "wheel_Wh": 579.04072396,
+      "aux_Wh": 75.0
+    },
+    "link": {
+      "sent": 3600.0,
+      "send_failed": 0.0,
+      "received": 3600.0,
+      "accepted": 3600.0,
+      "rejected": 0.0,
+      "rx_errors": 0.0,
+      "budget_hits": 0.0,
+      "valid_batches": 17994.0,
+      "expired_steps": 0.0
+    },
+    "advised_sources": 3600,
+    "fallback_batches": 6,
+    "max_full_batch_source_age_ms": 70.357027,
+    "partial_advised_batches": 0,
+    "coverage_pct": 99.96666666666667,
+    "mean_advisor_ms": 1.3491784722222222,
+    "p99_advisor_ms": 1.9446,
+    "max_advisor_ms": 3.0322,
+    "mean_10ms_target_met": true
+  },
+  "scope": "sampled software-in-loop evidence; no worst-case or safety-certification claim"
+}

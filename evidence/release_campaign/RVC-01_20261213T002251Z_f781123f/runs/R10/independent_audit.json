@@ -1,0 +1,33 @@
+{
+  "expected_stop_predicates_met": null,
+  "issue_count": 0,
+  "issues": [],
+  "metrics": {
+    "advised_steps": 21010,
+    "chemical_wh": 588.9302297581933,
+    "completed_batches": 2400,
+    "coverage": 0.8754166666666666,
+    "distance_m": 651.8724852709178,
+    "endpoint_s": 24.0,
+    "energy_balance_error_wh": 2.900151230278425e-10,
+    "executed_steps": 24000,
+    "exit_code": 0,
+    "failed_slots": [],
+    "horizon_rejects": 0,
+    "maximum_release_lateness_ms": 1.396645,
+    "maximum_response_ms": 3.915931,
+    "minimum_margin_ms": 6.084069,
+    "model": "Plant API model: 0.9.0-energy-synthetic | API v2",
+    "p01_margin_ms": 8.870346,
+    "parameter_sha256": "df0c748355970f6d7e641e910b36e78e1ba2f126a9860e6e779020f216e74449",
+    "planned_batches": 2400,
+    "planned_coverage": 0.8754166666666666,
+    "session": "622200705",
+    "shortfall_steps": 0,
+    "wheel_wh": 506.51516041745043
+  },
+  "original_v6_result": "PASS",
+  "result": "PASS",
+  "runtime": "COMPLETE",
+  "scope": "sampled trace and independent raw-record recomputation"
+}

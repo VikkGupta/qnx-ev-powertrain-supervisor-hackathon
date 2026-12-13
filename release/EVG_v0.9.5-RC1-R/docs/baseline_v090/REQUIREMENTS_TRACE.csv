@@ -1,0 +1,15 @@
+requirement,acceptance,implementation,evidence,status
+MOD-01,Quadratic motor loss signed DC plus fixed rotating load,evg_motor_loss.c,test_reference_vectors.txt;test_energy_v090.txt,HOST_PASS
+MOD-02,State-dependent battery envelope and exact signed energy equations,evg_battery.c,test_reference_vectors.txt;test_energy_v090.txt,HOST_PASS
+MOD-03,Maximum fixed-split feasible scale with bounded numerical method,evg_power_limit.c,quadratic_oracle.json;test_energy_v090.txt,HOST_PASS_RESTRICTED
+MOD-04,No independently clipped terminal power; reject infeasible fixed loads,evg_plant.c,test_energy_v090.txt,HOST_PASS
+MOD-05,Transactional plant and energy commit,evg_energy.c;evg_plant.c,test_energy_v090.txt,HOST_PASS
+MOD-06,Preserve original baseline byte identity,baseline original ZIP,legacy_test_plant_vmodel.txt;legacy_test_v071_regression.txt,HOST_PASS
+INT-01,Single versioned parameter artifact and shared model reference,config/model.json;generate_config.py;export_shared_points.py,shared_points_export.txt,HOST_PASS
+INT-02,C/Python parity using independently evaluated references,generated C adapter;Person B reference pack,test_reference_vectors.txt,C_SIDE_PASS_PYTHON_PARITY_OPEN
+SYS-01,Preserve deterministic Guardian and dispatch gate,evg_guardian.c;app/evg_qnx_rt_main.c,test_guardian.txt;test_dispatch.txt,HOST_COMPONENT_PASS_TARGET_OPEN
+SYS-02,Matched-performance comparison,evg_energy_compare.c,paired_synthetic_summary.txt,OFFLINE_SYNTHETIC_PASS_ONLY
+G1,Joint model review and QNX smoke,runbook,not executed,OPEN
+G2,Total demand allocator and slew coordination,future v0.9.1,not implemented,OPEN
+G4,Live source fresh advisory integration,future v0.9.2+,not implemented,OPEN
+G5,Full QNX verification and timing,runbook,not executed,OPEN

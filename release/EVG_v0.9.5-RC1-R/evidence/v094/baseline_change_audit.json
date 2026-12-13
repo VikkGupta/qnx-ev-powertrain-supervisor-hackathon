@@ -1,0 +1,17 @@
+{
+  "unchanged_count": 180,
+  "changed": {
+    "app/evg_dynamic_compare.c": "modified",
+    "app/evg_journey_compare.c": "modified",
+    "app/evg_qnx_rt_main.c": "modified",
+    "common/evg_link.h": "modified",
+    "integration/jev_udp_adapter.py": "modified",
+    "integration/protocol.py": "modified",
+    "integration/shared_model.py": "modified",
+    "integration/test_link_mutations.py": "modified",
+    "scripts/build.py": "modified",
+    "src/evg_link.c": "modified"
+  },
+  "protected_core_unchanged": false,
+  "person_b_unchanged": true
+}

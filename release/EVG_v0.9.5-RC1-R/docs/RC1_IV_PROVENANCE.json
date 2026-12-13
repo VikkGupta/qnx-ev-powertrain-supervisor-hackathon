@@ -1,0 +1,15 @@
+{
+  "inputs": {
+    "EVG_v0.9.5-A2.zip": "c73d462d80a6017da3c25c66ef6d3eb13a72f1b106e514039902a4469932a38d",
+    "Person_B_v095_B1_Optimizer_Delivery_2026-12-11.zip": "c24657460620be61aa10f95fbe7ba95ed288927f1ce2568e7e7f8687ffc5fd79",
+    "Person_B_v095_Task_B2_Forecast_Evaluation_2026-12-11.zip": "1d0a2ca23593741287d4b97c0fb5970548658391848a5ea914e23a3d0d3f6d5b",
+    "target_evidence_A2.zip": "43aa290704b956bb43211548d656213d8eaceaa9b080fcdde2d2b55b10f499e7",
+    "EVG_v0.9.5-A2_Evidence.zip": "a96cb3b58b69311d4d3fe9810149a3a097323d957291631b9b52c9b3eee87bb7",
+    "T02_116348668_20261211_125326.zip": "61be2d4d9e1a83f2c943ae4a1adf0ed78d845666338fd48fe61312a6af073fe4",
+    "EVG_JEV_v0.9.5-RC1_Build_Plan.md": "7ee663e650c5ce8fe93305c7b023e04a00780effe6209625fffd115834cd7765"
+  },
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "gcc": "gcc (Debian 14.2.0-19) 14.2.0",
+  "scope": "RC1-I/V only; no target acceptance",
+  "c_unchanged": true
+}

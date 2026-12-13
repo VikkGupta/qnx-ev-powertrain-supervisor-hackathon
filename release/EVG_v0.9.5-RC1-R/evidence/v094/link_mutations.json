@@ -1,0 +1,57 @@
+{
+  "ignore_parameter_hash": {
+    "compiled": true,
+    "detected": true,
+    "failures": [
+      "FAIL hash"
+    ]
+  },
+  "allow_duplicate_sequence": {
+    "compiled": true,
+    "detected": true,
+    "failures": [
+      "FAIL duplicate no refresh"
+    ]
+  },
+  "ignore_source_age_at_dispatch": {
+    "compiled": true,
+    "detected": true,
+    "failures": [
+      "FAIL source plus one",
+      "FAIL gate expired zero",
+      "FAIL gate preserves strict stop",
+      "FAIL expired fallback"
+    ]
+  },
+  "ignore_demand_change": {
+    "compiled": true,
+    "detected": true,
+    "failures": [
+      "FAIL changed demand"
+    ]
+  },
+  "ignore_gate_expiry": {
+    "compiled": true,
+    "detected": true,
+    "failures": [
+      "FAIL gate expired zero",
+      "FAIL gate preserves strict stop",
+      "FAIL gate invalid clock zero"
+    ]
+  },
+  "ignore_session": {
+    "compiled": true,
+    "detected": true,
+    "failures": [
+      "FAIL foreign session",
+      "FAIL valid"
+    ]
+  },
+  "ignore_reserved": {
+    "compiled": true,
+    "detected": true,
+    "failures": [
+      "FAIL reserved"
+    ]
+  }
+}

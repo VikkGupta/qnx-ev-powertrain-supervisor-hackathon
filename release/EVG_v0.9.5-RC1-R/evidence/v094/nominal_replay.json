@@ -1,0 +1,86 @@
+[
+  {
+    "file": "S07_U0_nominal_obs.csv",
+    "match": true,
+    "actual": "ea7ebb2e8f3b7b0f280260b1a45f54223147f167dc216a7b9eaaf18c20dfbc9d",
+    "reference": "ea7ebb2e8f3b7b0f280260b1a45f54223147f167dc216a7b9eaaf18c20dfbc9d"
+  },
+  {
+    "file": "S07_U0_nominal_out.csv",
+    "match": true,
+    "actual": "625a9fb39c087bf7d4dd642ccbb0b7f7485adeddca072e0cfef15cdc4f225ea1",
+    "reference": "625a9fb39c087bf7d4dd642ccbb0b7f7485adeddca072e0cfef15cdc4f225ea1"
+  },
+  {
+    "file": "S08_U0_nominal_obs.csv",
+    "match": true,
+    "actual": "d83f0229b69b7ee48b13c708e649696b6b2fa948ff6ef9d9e5339a055e50a2f5",
+    "reference": "d83f0229b69b7ee48b13c708e649696b6b2fa948ff6ef9d9e5339a055e50a2f5"
+  },
+  {
+    "file": "S08_U0_nominal_out.csv",
+    "match": true,
+    "actual": "90fbdfb6a7c50cb8b1574c573d59781e7cebfa4e0cbacd59daff7c98c5a40dae",
+    "reference": "90fbdfb6a7c50cb8b1574c573d59781e7cebfa4e0cbacd59daff7c98c5a40dae"
+  },
+  {
+    "file": "S09_U0_nominal_obs.csv",
+    "match": true,
+    "actual": "cbd58bf99b456d9d8c0ed21d35433368c37f438402c2b4d011bf8bc463cc7508",
+    "reference": "cbd58bf99b456d9d8c0ed21d35433368c37f438402c2b4d011bf8bc463cc7508"
+  },
+  {
+    "file": "S09_U0_nominal_out.csv",
+    "match": true,
+    "actual": "d74650f87b00183c971eec610fe543b31f69df3aaa16e9ad81832c0883b5a4bd",
+    "reference": "d74650f87b00183c971eec610fe543b31f69df3aaa16e9ad81832c0883b5a4bd"
+  },
+  {
+    "file": "S10_U0_nominal_obs.csv",
+    "match": true,
+    "actual": "090c2181accbcbf3dcef502a07464e8309a7c74f13621e059ea31f38e146d0b6",
+    "reference": "090c2181accbcbf3dcef502a07464e8309a7c74f13621e059ea31f38e146d0b6"
+  },
+  {
+    "file": "S10_U0_nominal_out.csv",
+    "match": true,
+    "actual": "daf66b01e135b3d44d56cc455b34648c17ff1d78edac3038d04bd93578a33c79",
+    "reference": "daf66b01e135b3d44d56cc455b34648c17ff1d78edac3038d04bd93578a33c79"
+  },
+  {
+    "file": "S11_U0_nominal_obs.csv",
+    "match": true,
+    "actual": "f24af1365fa0a26cfc7a210575884a6ec1c9418b02ad5465618a1c583348d5cf",
+    "reference": "f24af1365fa0a26cfc7a210575884a6ec1c9418b02ad5465618a1c583348d5cf"
+  },
+  {
+    "file": "S11_U0_nominal_out.csv",
+    "match": true,
+    "actual": "53140ae68f4abb1c94ab988ac6ae75c78459adcd4b221dcf56bea08b00489fd9",
+    "reference": "53140ae68f4abb1c94ab988ac6ae75c78459adcd4b221dcf56bea08b00489fd9"
+  },
+  {
+    "file": "S12_U0_nominal_obs.csv",
+    "match": true,
+    "actual": "cc4ace22cf78885fcc7205e680e039ae28ebc56eb8206b5d30f14367ad060284",
+    "reference": "cc4ace22cf78885fcc7205e680e039ae28ebc56eb8206b5d30f14367ad060284"
+  },
+  {
+    "file": "S12_U0_nominal_out.csv",
+    "match": true,
+    "actual": "13bdf581dba4582924bdd0465de7e9c9eda6eadb41b2eb0b572b3e39e181a1d4",
+    "reference": "13bdf581dba4582924bdd0465de7e9c9eda6eadb41b2eb0b572b3e39e181a1d4"
+  },
+  {
+    "file": "S13_U0_nominal_obs.csv",
+    "match": true,
+    "actual": "aed699dff9a5a25f327b08102c0bf06c2b4d8115f20fb27c230cf002a30c6374",
+    "reference": "aed699dff9a5a25f327b08102c0bf06c2b4d8115f20fb27c230cf002a30c6374"
+  },
+  {
+    "file": "S13_U0_nominal_out.csv",
+    "match": true,
+    "actual": "2123e58bf61e8d718e4bdec3e029feb079a68cb26e6f05963a4c1e3e5d7d313b",
+    "reference": "2123e58bf61e8d718e4bdec3e029feb079a68cb26e6f05963a4c1e3e5d7d313b"
+  }
+]

@@ -1,0 +1,39 @@
+PASS observation golden bytes
+PASS advisory golden bytes
+PASS length short
+PASS length long
+PASS version
+PASS hash
+PASS reserved
+PASS status
+PASS NaN
+PASS out of range
+PASS unsent source rejected
+PASS record source
+PASS duplicate observation rejected
+PASS future observation rejected
+PASS stale source rejected
+PASS foreign session
+PASS unknown source
+PASS valid
+PASS selected
+PASS duplicate no refresh
+PASS reordered
+PASS source equality
+PASS source plus one
+PASS gate equality retains authority
+PASS gate expired zero
+PASS gate preserves strict stop
+PASS gate invalid clock zero
+PASS future receipt
+PASS changed demand
+PASS expired fallback
+PASS explicit infeasible replaces lease
+PASS new seq clock regression
+PASS ring overwrite
+PASS evicted source
+PASS new source
+PASS old source even newer seq
+PASS bad quality not recorded
+PASS nonfinite observation not encoded
+Link: 38/38 passed

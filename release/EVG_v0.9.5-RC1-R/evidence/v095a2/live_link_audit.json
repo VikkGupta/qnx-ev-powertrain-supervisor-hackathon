@@ -1,0 +1,14 @@
+{
+  "runtime_exit": 0,
+  "scope": "host POSIX SCHED_OTHER only",
+  "batches": 2400,
+  "valid_advised_batches": 2399,
+  "advice_coverage": 0.9995833333333334,
+  "fallback_batches": 1,
+  "expired_steps": 0,
+  "dropped_replies": 0,
+  "accepted_after_drop": false,
+  "faults": 0,
+  "first_failures": [],
+  "max_advisor_ms": 22.374249
+}

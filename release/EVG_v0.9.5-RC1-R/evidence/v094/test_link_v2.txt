@@ -1,0 +1,22 @@
+PASS v2 encode
+PASS reject same model measurement timestamp
+PASS reject nonfinite
+PASS source ring record
+PASS v1 not accepted on v2 link
+PASS v2 accepted
+PASS bounded change inclusive
+PASS bounded change outside
+PASS sign transition
+PASS zero transition
+PASS nonfinite demand
+PASS TTL inclusive
+PASS TTL +1 rejects
+PASS expired lease zeros dispatch
+PASS same source higher sequence cannot refresh
+PASS new source
+PASS new advice
+PASS deadband
+PASS deadband exit
+PASS reserved reject
+PASS v2 rejected on v1 link
+Link v2: 21/21 passed

@@ -1,0 +1,6 @@
+{
+  "cases": 10,
+  "checks": 144,
+  "failures": [],
+  "scope": "C operating-point parity only; adapter alignment, not independent mathematical or physical validation"
+}

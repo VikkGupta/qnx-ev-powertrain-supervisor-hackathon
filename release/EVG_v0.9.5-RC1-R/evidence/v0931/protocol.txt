@@ -1,0 +1,11 @@
+test_bad_header (__main__.Tests.test_bad_header) ... ok
+test_c_interoperability (__main__.Tests.test_c_interoperability) ... ok
+test_invalid_advisory (__main__.Tests.test_invalid_advisory) ... ok
+test_lengths (__main__.Tests.test_lengths) ... ok
+test_nonfinite (__main__.Tests.test_nonfinite) ... ok
+test_valid (__main__.Tests.test_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK

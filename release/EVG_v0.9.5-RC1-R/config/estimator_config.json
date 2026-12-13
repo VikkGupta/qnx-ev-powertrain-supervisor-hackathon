@@ -1,0 +1,1 @@
+{"forgetting_factor":0.98,"minimum_torque_nm":10,"noise_floor_w":25,"information_full":0.5,"sigma_full_w_per_nm2":0.005,"sigma_abstain_w_per_nm2":0.025,"max_measurement_age_ns":5000000,"outlier_floor_w":300,"change_confirm_samples":3,"bus_bias_threshold_w":80,"bus_bias_samples":20,"grid":200,"demand_rate_limit_nm_s":3000}

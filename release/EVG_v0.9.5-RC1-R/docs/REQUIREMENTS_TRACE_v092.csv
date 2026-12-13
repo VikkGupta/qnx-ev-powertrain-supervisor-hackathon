@@ -1,0 +1,11 @@
+ID,Requirement,Implementation,Verification,Evidence,Status
+LINK-01,Exact versioned wire codec and model identity,src/evg_link.c; integration/protocol.py,test_link; test_protocol,evidence/v092/test_link_final.txt; python_protocol_tests.txt,HOST_PASS
+LINK-02,Nonblocking bounded latest-value transport,src/evg_link.c; app/evg_qnx_rt_main.c,run_fault_campaign,evidence/v092/fault_final/status.json,HOST_PASS_TARGET_OPEN
+LINK-03,Reject replay invalid session and unknown source without refreshing lease,evg_link_accept,test_link and fault_peer and mutants,evidence/v092/test_link_final.txt; fault_final/status.json; link_mutations.json,HOST_PASS
+LINK-04,Check source and receipt age and demand at decision and each dispatch,evg_link_preference; evg_link_gate,test_link boundaries and mutants,evidence/v092/test_link_final.txt; link_mutations.json,COMPONENT_PASS_MIDBATCH_RUNTIME_OPEN
+LINK-05,No peer or missing reply retains fallback control,evg_link_preference; evg_allocate_guarded,loopback_final drop and fault_final no_peer,evidence/v092/loopback_final/drop_audit.txt; fault_final/status.json,HOST_PASS
+LINK-06,Use B optimizer with shared model without modifying B, integration/shared_model.py; jev_udp_adapter.py,source identity; B tests; model parity; live run,evidence/v092/source_identity.json; person_b_tests.txt; model_parity.json; live_acceptance.json,HOST_PASS_JOINT_APPROVAL_OPEN
+LINK-07,No regression of core authority and energy,unchanged 27 core files; app integration,363 native and offline audit,evidence/v092/source_identity.json; offline_audit.json,HOST_PASS
+LINK-08,Equivalent performance comparison for energy claim,check_live_trace,successful fixed retry vs final JEV,evidence/v092/live_acceptance.json,HOST_PASS_SYNTHETIC
+LINK-09,Complete nominal QNX target campaign,build_qnx_runtime.cmd; QNX runbook,QNX target tests,not yet available,OPEN
+LINK-10,Timing under load and full integrated fault campaign,not complete,loaded target and per-invocation trace,not yet available,OPEN

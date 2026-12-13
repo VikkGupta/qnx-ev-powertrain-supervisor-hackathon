@@ -1,0 +1,49 @@
+{
+  "completion_marker": "RC1R_DONE_e47428e7d65c3e4f70cc8daa",
+  "errors": {},
+  "exit": 0,
+  "files": {
+    "batches.csv": {
+      "local": {
+        "bytes": 507449,
+        "sha256": "b912e56751fd0098829dd5e23d219ec3cbe071dd25a06da1396589076aa5978c"
+      },
+      "remote": {
+        "bytes": 507449,
+        "sha256": "b912e56751fd0098829dd5e23d219ec3cbe071dd25a06da1396589076aa5978c"
+      }
+    },
+    "exit.txt": {
+      "local": {
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "remote": {
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      }
+    },
+    "runtime.txt": {
+      "local": {
+        "bytes": 4683,
+        "sha256": "8a34cdf2f43dde192dcc3eb00fb2d38513be0b41212c9624914ad3632379f51a"
+      },
+      "remote": {
+        "bytes": 4683,
+        "sha256": "8a34cdf2f43dde192dcc3eb00fb2d38513be0b41212c9624914ad3632379f51a"
+      }
+    },
+    "timing.csv": {
+      "local": {
+        "bytes": 406173,
+        "sha256": "5f70365a5ab86bda10a36046697c6dd5dfce2a12aed228658c39e7bead695529"
+      },
+      "remote": {
+        "bytes": 406173,
+        "sha256": "5f70365a5ab86bda10a36046697c6dd5dfce2a12aed228658c39e7bead695529"
+      }
+    }
+  },
+  "remote_directory": "/data/evg_rc1r_admin/T07_584559399_20261213_013234_a082bb",
+  "status": "VERIFIED"
+}

@@ -1,0 +1,32 @@
+{
+  "adaptive_wh": 588.9105319383953,
+  "initial_condition_basis": "Same frozen binary, S01/U3 setup; first committed speed included in trace comparison",
+  "nominal_wh": 590.2227850069606,
+  "observed_differences": {
+    "demand_nm": 0.0,
+    "distance_m": 0.0,
+    "speed_mps": 3.552713678800501e-15,
+    "wheel_wh": 0.0
+  },
+  "opportunity_reason": "No matched perfect-parameter native reference",
+  "opportunity_recovery": null,
+  "savings_pct": 0.22233182145787664,
+  "savings_wh": 1.3122530685653828,
+  "sources": [
+    {
+      "bytes": 510354,
+      "sha256": "e8ffd7f7b9e3bec6a4e8697811f8fadbefde60f616380380ba4d1ef718ade8f8"
+    },
+    {
+      "bytes": 582919,
+      "sha256": "6eb8a4aca45298b354f921cb8821475915777efedda205f3e756061b1aedb1b2"
+    }
+  ],
+  "status": "MATCHED",
+  "tolerances": {
+    "demand_nm": 1e-08,
+    "distance_m": 1e-06,
+    "speed_mps": 1e-06,
+    "wheel_wh": 1e-06
+  }
+}

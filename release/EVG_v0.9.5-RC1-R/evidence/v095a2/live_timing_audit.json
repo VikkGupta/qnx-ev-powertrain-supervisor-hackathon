@@ -1,0 +1,23 @@
+{
+  "pass": true,
+  "expected": 2400,
+  "timing_rows": 2400,
+  "batch_rows": 2400,
+  "release_lateness": {
+    "mean_us": 111.71273708333332,
+    "p99_us": 323.479,
+    "p999_us": 2584.562,
+    "max_us": 6056.242
+  },
+  "completion_response": {
+    "mean_us": 148.69128791666665,
+    "p99_us": 506.006,
+    "p999_us": 2724.302,
+    "max_us": 6088.13
+  },
+  "early_wake_retries": 0,
+  "interrupts": 0,
+  "failures": 0,
+  "first_errors": [],
+  "scope": "strict successful-run CSV screen, not proof of actual actuation or worst-case bounds; partial/failed runs must be retained separately"
+}

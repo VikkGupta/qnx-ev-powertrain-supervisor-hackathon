@@ -1,0 +1,2 @@
+PASS S01 U3 nominal: 24000 steps, 590.222785007 Wh, wheel 1823454.5775 J, distance 651.872485 m, shortfall 0
+Both legacy trace CSV files byte-identical

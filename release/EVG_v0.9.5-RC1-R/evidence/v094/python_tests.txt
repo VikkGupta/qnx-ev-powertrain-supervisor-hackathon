@@ -1,0 +1,13 @@
+test_both_motor_steps (__main__.Tests.test_both_motor_steps) ... ok
+test_exact_step_ramp_and_low_excitation (__main__.Tests.test_exact_step_ramp_and_low_excitation) ... ok
+test_forecast (__main__.Tests.test_forecast) ... ok
+test_noise_and_gaps (__main__.Tests.test_noise_and_gaps) ... ok
+test_optimizer_independent_optimum (__main__.Tests.test_optimizer_independent_optimum) ... ok
+test_protocol_v2 (__main__.Tests.test_protocol_v2) ... ok
+test_sensor_faults (__main__.Tests.test_sensor_faults) ... ok
+test_supervisor_bias_and_delay (__main__.Tests.test_supervisor_bias_and_delay) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.148s
+
+OK

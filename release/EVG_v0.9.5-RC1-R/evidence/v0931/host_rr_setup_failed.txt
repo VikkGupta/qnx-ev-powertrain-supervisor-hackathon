@@ -1,0 +1,2 @@
+pthread_setschedparam: Invalid argument (22); requested policy not applied
+Drive scenario 11; uncertainty 0 (0 = original nominal)

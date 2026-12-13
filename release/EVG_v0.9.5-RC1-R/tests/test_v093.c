@@ -1,0 +1,9 @@
+#include "evg_scenario.h"
+#include "evg_energy.h"
+#include "evg_allocation.h"
+#include <math.h>
+#include <stdio.h>
+#include <string.h>
+static unsigned count=0;
+#define CHECK(x) do{++count;if(!(x)){fprintf(stderr,"FAIL line %d: %s\n",__LINE__,#x);return 1;}}while(0)
+int main(void){evg_plant_t p,q,v;evg_plant_output_t a,b;evg_energy_t e={0},f={0};evg_plant_input_t u={50,75,0,.95,0};double c[2]={.12,.065},bad[2]={NAN,.065},actual[2]={.15,.13};evg93_drive_t d;evg_battery_envelope_t en,ev;unsigned s,k;CHECK(evg_plant_init_default(&p)==0);q=p;CHECK(evg_energy_step(&p,&u,&a,&e)==0);CHECK(evg_energy_step_actual(&q,&u,&b,&f,c)==0);CHECK(!memcmp(p.state,q.state,sizeof(p.state))&&!memcmp(a.diagnostic,b.diagnostic,sizeof(a.diagnostic))&&e.chemical_j==f.chemical_j);q=p;CHECK(evg_energy_step_actual(&q,&u,&b,&f,bad)!=0&&q.tick_index==p.tick_index&&!memcmp(q.state,p.state,sizeof(p.state)));q=p;CHECK(evg_plant_step(&p,&u,&a)==0);CHECK(evg_plant_step_actual(&q,&u,&b,actual)==0);CHECK(fabs((b.diagnostic[17]-a.diagnostic[17])-.03*50*50)<1e-8);CHECK(fabs((b.diagnostic[18]-a.diagnostic[18])-.065*75*75)<1e-8);CHECK(evg93_controller_view(&p,1,&v));CHECK(evg93_envelope(&p,&en)&&evg93_envelope(&v,&ev));CHECK(en.discharge-ev.discharge>=.06*150*150+.115*180*180);CHECK(en.charge-ev.charge>=.03*150*150+.02*180*180);CHECK(evg93_robust_point(&p,150,180));CHECK(evg93_robust_point(&p,-150,-180));CHECK(!evg93_robust_point(&p,151,180));CHECK(!evg93_drive(0,0,&d)&&!evg93_drive(1,2400,&d));CHECK(!evg93_truth(5,0,c));CHECK(evg93_truth(2,799,c)&&c[1]==.065);CHECK(evg93_truth(2,800,c)&&c[1]==.13);CHECK(evg93_truth(4,1600,c)&&fabs(c[0]-.09)<1e-15&&fabs(c[1]-.15)<1e-15);for(s=1;s<=6;s++){CHECK(evg93_initial(s,&p));for(k=0;k<2400;k+=100){CHECK(evg93_drive(s,k,&d)&&isfinite(d.demand)&&d.mu>=.05&&d.mu<=1.5&&fabs(d.grade)<=.15);}}printf("PASS %u v093 assertions\n",count);return 0;}

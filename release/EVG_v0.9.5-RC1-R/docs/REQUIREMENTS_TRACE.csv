@@ -1,0 +1,14 @@
+requirement,acceptance,implementation,evidence,status
+ALC-01,Signed total wheel demand and valid units,evg_allocation.c;evg_allocation.h,test_allocation.txt;allocation_trace_check.json,HOST_PASS
+ALC-02,Maximize reachable total then minimize preference deviation,evg_allocation.c,allocation_oracle.json;test_allocation.txt,HOST_PASS_TESTED_SET
+ALC-03,Motor tire and joint battery constraints without power clipping,evg_allocation.c;existing physical modules,allocation_oracle.json;test_allocation.txt,HOST_PASS_TESTED_SET
+ALC-04,Coordinated slew and zero crossing with invoked history,evg_allocation.c;evg_qnx_rt_main.c,test_allocation.txt;transition_v091.csv;allocation_trace_check.json,HOST_PASS
+ALC-05,Deterministic fallback for absent invalid unavailable preferences,evg_allocation.c,test_allocation.txt;allocation_trace_check.json,HOST_PASS_SIMULATED_ONLY
+ALC-06,Post Guardian physical and demand validation then dispatch gate,evg_allocation_finalize;evg_qnx_rt_main.c,test_allocation.txt;test_dispatch.txt;allocation_mutations.json,HOST_PASS_TESTED_SET
+ALC-07,Independent oracle and regression; keep failures,verify_allocation_oracle.py;verify_host.py;verify_allocation_mutations.py,allocation_oracle_initial_failure.json;recheck_final.txt;allocation_mutations.json,HOST_PASS
+ALC-08,Paired energy comparison and fallback demonstration,evg_allocation_compare.c;evg_qnx_rt_main.c,allocation_trace_check.json;runtime_host_final_*.txt,OFFLINE_PASS_TARGET_OPEN
+MOD-REG,Retain v0.9.0 physical equations and parameters,shared parameter enum;unchanged physical modules,baseline_comparison.json;test_reference_vectors.txt;test_energy_v090.txt,HOST_PASS
+G1,Joint model review and C/Python parity,Person A and B,v0.9.0 evidence only;Python parity pending,OPEN
+G2,QNX allocation acceptance,run target campaign,QNX_RUNBOOK.md,OPEN
+G4,Live source fresh advisory integration,future v0.9.2,not implemented,OPEN
+G5,Full target timing and fault acceptance,future integrated campaign,host timing failures retained,OPEN

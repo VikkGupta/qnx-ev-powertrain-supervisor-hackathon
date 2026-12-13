@@ -1,0 +1,5 @@
+( /data/evg_rc1r_admin/test_measurement 2>&1 ); rc=$?; printf "\nRC1R_DONE_7b2ffb8b1e527babecd169c9:%s\n" "$rc"
+PASS measurement chronology, diagnostics mapping, invalid handling (7 checks)
+
+RC1R_DONE_7b2ffb8b1e527babecd169c9:0
+# 

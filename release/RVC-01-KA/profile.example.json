@@ -1,0 +1,9 @@
+{
+  "vbs_memory_integrity": "REPLACE with observed Windows VBS and Memory Integrity state",
+  "vmware_monitor": "REPLACE with observed VMware monitor mode",
+  "vcpu_ram": "REPLACE with VM vCPU count and RAM",
+  "power_mode": "REPLACE with observed Windows power mode",
+  "affinity": "REPLACE with observed VM affinity or default",
+  "load": "REPLACE with declared dashboard, capture and significant concurrent load",
+  "keepalive": "disabled"
+}

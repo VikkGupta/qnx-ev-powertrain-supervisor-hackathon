@@ -1,0 +1,3 @@
+DETECTED retention_decay_disabled
+DETECTED invalid_trust_not_cleared
+DETECTED independent_weights_disabled

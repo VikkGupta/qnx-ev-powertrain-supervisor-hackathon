@@ -1,0 +1,10 @@
+{
+  "duration_s":24,"knot_s":4,"initial_soc":0.8,"initial_temp_c":25,"scenarios":[
+    {"id":"S01","description":"Acceleration ramps and steps","initial_speed_mps":12,"demand_nm":[300,700,1400,1600,1300,500,200],"mu":[0.95,0.95,0.95,0.95,0.95,0.95,0.95],"grade":[0,0,0,0,0,0,0]},
+    {"id":"S02","description":"Cruise with modest demand variation","initial_speed_mps":20,"demand_nm":[110,140,100,150,120,100,130],"mu":[0.95,0.95,0.95,0.95,0.95,0.95,0.95],"grade":[0,0,0,0,0,0,0]},
+    {"id":"S03","description":"Deceleration to coast","initial_speed_mps":20,"demand_nm":[800,600,300,100,0,0,0],"mu":[0.95,0.95,0.95,0.95,0.95,0.95,0.95],"grade":[0,0,0,0,0,0,0]},
+    {"id":"S04","description":"Changing regenerative demand","initial_speed_mps":25,"demand_nm":[300,0,-500,-700,-450,-200,0],"mu":[0.95,0.95,0.95,0.95,0.95,0.95,0.95],"grade":[0,0,0,0,0,0,0]},
+    {"id":"S05","description":"Rolling stop-go, no standstill","initial_speed_mps":15,"demand_nm":[600,-350,900,-500,1000,-450,200],"mu":[0.95,0.95,0.95,0.95,0.95,0.95,0.95],"grade":[0,0,0,0,0,0,0]},
+    {"id":"S06","description":"Grade and friction variation (holdout)","initial_speed_mps":15,"demand_nm":[400,900,1300,800,400,-350,200],"mu":[0.95,0.8,0.55,0.4,0.65,0.9,0.95],"grade":[0,0.025,0.06,0.03,0,-0.05,0]}
+  ]
+}

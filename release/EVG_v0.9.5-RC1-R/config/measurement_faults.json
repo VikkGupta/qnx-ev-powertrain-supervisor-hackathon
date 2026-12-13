@@ -1,0 +1,1 @@
+{"M0":{},"M1":{"power_noise":25},"M2":{"power_noise":100},"M3":{"power_noise":300},"M4":{"power_bias":100},"M5":{"torque_noise":0.3},"M6":{"speed_noise":0.75},"M7":{"freeze_samples":40},"M8":{"delay_samples":2},"M9":{"missing_samples":10},"M10":{"invalid_samples":5},"M11":{"power_noise":100,"torque_noise":0.3,"delay_samples":2}}

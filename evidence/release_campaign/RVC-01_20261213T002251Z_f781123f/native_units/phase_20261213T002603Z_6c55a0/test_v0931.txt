@@ -1,0 +1,5 @@
+( /data/evg_rc1r_admin/test_v0931 2>&1 ); rc=$?; printf "\nRC1R_DONE_6776efa1f98ea15362c71e31:%s\n" "$rc"
+PASS 19796 v0931 assertions
+
+RC1R_DONE_6776efa1f98ea15362c71e31:0
+# 
