@@ -5,7 +5,9 @@
 - Added the exact frozen integrated release and KA orchestration, without changing existing contributor optimizer files.
 - Added public selected traces from the 21/21 passing native campaign and four recorded replay fixtures.
 - Added evidence provenance, verification commands and known limitations.
-- Final dashboard UI and video pending.
+- Added the offline engineering Studio and final jury presentation, including recovery and constraint graphs.
+- Added the optional native R03 demonstration and offline R08 timing-proof launcher.
+- Updated public package integrity manifest; frozen source and campaign evidence unchanged.
 
 ## Initial contributor snapshot
 

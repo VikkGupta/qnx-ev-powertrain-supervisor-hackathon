@@ -4,6 +4,20 @@ QNX Global Hackathon — integrated release v0.9.5-RC1-R. **AI for intelligence.
 
 EVG is the independently authoritative C supervisor running natively in QNX 8.0 x86_64; JEV is a Python advisory estimator and energy-aware torque-split optimizer on the Windows host. The synthetic dual-motor vehicle plant integrates at 1 ms; EVG schedules at 100 Hz with strict fail-stop. JEV cannot directly command the plant.
 
+## Start here
+
+**No QNX installation required for the recorded demonstration.** Clone this repository, then open [Jury Mode](studio/app/jury.html) locally in Chrome or Edge. Click Fullscreen and Play demo for a 64-second guided replay. For detailed signals and all 21 cases, open [Engineering Studio](studio/app/index.html).
+
+From the repository root on Windows:
+
+```powershell
+Start-Process .\studio\app\jury.html
+py -3.12 -B .\scripts\verify\verify_submission.py
+py -3.12 -B .\studio\app\build_data.py --check
+```
+
+The dashboards are recorded replay of native QNX evidence, not live controller execution. See [Studio instructions](studio/README.md).
+
 ## Final measured results
 
 | Result | Evidence |
@@ -21,7 +35,9 @@ EVG is the independently authoritative C supervisor running natively in QNX 8.0 
 - `release/EVG_v0.9.5-RC1-R/`: pinned integrated C/Python source, configuration, tests, historical baseline material, V6 coordinator and QNX application cross-builds. The 311-file source manifest is preserved verbatim.
 - `release/RVC-01-KA/`: exact campaign orchestration scripts plus tests and documentation.
 - `evidence/release_campaign/RVC-01_20261213T002251Z_f781123f/`: selected final traces, audit reports, metrics, provenance.
-- `studio/replay/`: four full-resolution recorded replay datasets, not a live dashboard.
+- `studio/app/`: offline jury presentation and full engineering dashboard, with checked-in evidence-derived data.
+- `studio/replay/`: four full-resolution recorded replay datasets.
+- `scripts/demo/`: optional native recovery demonstration and recorded timing-proof launcher.
 - `jev/optimizer/` and `tests/jev/`: original contributor snapshot retained for attribution and component tests. Older reserved directories are not the integrated runtime.
 
 ## Local verification
@@ -39,4 +55,6 @@ For QNX cross-build and deployment, see [frozen runbook](release/EVG_v0.9.5-RC1-
 
 ## Attribution and scope
 
-Existing contributor code and licence notices are retained. The final submission is a synthetic-plant research demonstrator, not a road-ready controller. The dashboard UI and final video are pending. See [limitations](docs/RELEASE_STATUS.md).
+Team contributions: Vikunt Gupta — EVG supervisor, QNX integration, native verification campaign and Studio demonstration; Bhaskar ([@bhaskar-das20](https://github.com/bhaskar-das20)) — JEV optimizer contribution. Existing contributor code and licence notices are retained. These credits describe technical contributions, not a separate ownership agreement.
+
+The final submission is a synthetic-plant research demonstrator, not a road-ready controller. The final video is distributed through the hackathon submission; no unpublished or unapproved media are required to run this repository. See [limitations](docs/RELEASE_STATUS.md).

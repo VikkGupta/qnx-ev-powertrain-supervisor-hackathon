@@ -8,12 +8,12 @@
     "sha256": "68606b12b1f3112ae3c8dedc23e97de58b06ecb283497fb77708404db82dfaa1"
   },
   "CHANGELOG.md": {
-    "bytes": 815,
-    "sha256": "f94ae602ba691ad1a8e887d69f9b0611f2c50f27ef577830a12fc79b7c8939f2"
+    "bytes": 1062,
+    "sha256": "20ea4b918f58e8d861bd0c05ffa6e55f8cc927ac060f035681e3cdefdde8aa8b"
   },
   "README.md": {
-    "bytes": 2840,
-    "sha256": "283178cd43a0da83fc9f130661005172533943a2b1d116c994c164050c45115d"
+    "bytes": 4073,
+    "sha256": "6170072ea5c09b839fd0cfdf217e251c4808cf514ed640aebd744306086df1cb"
   },
   "docs/INITIAL_OPTIMIZER_SNAPSHOT.md": {
     "bytes": 2375,
@@ -2151,13 +2151,61 @@
     "bytes": 21084,
     "sha256": "a2f62cec1716d949fa2eced74a02063cb1e353771805b7b75965c230f9f27df0"
   },
+  "scripts/demo/README.md": {
+    "bytes": 1183,
+    "sha256": "cec41450f1786208b66f5a49d00b33236a7e896c1ee5d691ac63823554a90b11"
+  },
+  "scripts/demo/Run_QNX_Recovery_Demo.py": {
+    "bytes": 13730,
+    "sha256": "dd388eb4cbe1f1a2d6e84c6869cfccc7dc50b21cd58f9dbc9ee622fa8d2153b6"
+  },
   "scripts/verify/verify_submission.py": {
     "bytes": 2111,
     "sha256": "b37b39d715cadb4a6bb49217ae739c63c42e56758ca0d2459a61ca54499b8aac"
   },
   "studio/README.md": {
-    "bytes": 397,
-    "sha256": "71f26de28fcea97b7b0e5754ed5f2e95fcd24f0f6dc8693c5352b4c6e2f14979"
+    "bytes": 773,
+    "sha256": "aeec92304cf2da3bf71fa044bcfb7c8c0c3551b3991abaefd554be0b0ae5cc5c"
+  },
+  "studio/app/JURY_README.md": {
+    "bytes": 4427,
+    "sha256": "b0cf6ecb40dc547138f9d8fd231f6bdf908c0187370eca7f9b5079a3e5af08e8"
+  },
+  "studio/app/README.md": {
+    "bytes": 6195,
+    "sha256": "92ded1a2d594d68ecc38af2d8879aad4115da2d2905a6ce181da0345fdc7ea7b"
+  },
+  "studio/app/build_data.py": {
+    "bytes": 8059,
+    "sha256": "756b15eaf0dbcb6f3165a5157d3f0412f2e685ca2a13773ee29d3ac941608661"
+  },
+  "studio/app/data.js": {
+    "bytes": 16375337,
+    "sha256": "1ef5b05269f90de8026d6caf424d5f7224f00254f0c05fd0a2af8ab966675e44"
+  },
+  "studio/app/index.html": {
+    "bytes": 2232,
+    "sha256": "95ae7dccb52f2fa17658fac6b07f49510aee229f3e24aa7347af07219c215233"
+  },
+  "studio/app/jury.css": {
+    "bytes": 7738,
+    "sha256": "b0e38ae415960c72b9f5e613328ae33836c2834da3c47e6b562c8b524c90ca56"
+  },
+  "studio/app/jury.html": {
+    "bytes": 1430,
+    "sha256": "bccfd877870c7216aff41b3fe295b5aa1710008503e3a67d5fc1777b464c9319"
+  },
+  "studio/app/jury.js": {
+    "bytes": 18626,
+    "sha256": "38f6ee774dece0c5a27ebfebb05a09407016e250ae168cf262eb275e79fac02e"
+  },
+  "studio/app/studio.css": {
+    "bytes": 8221,
+    "sha256": "023a00038ad2578c74923ca86cc5ec5200c7a24f5049175c8234f9df2a0ee55e"
+  },
+  "studio/app/studio.js": {
+    "bytes": 24021,
+    "sha256": "8513458fcd473b939611b641d8704af36af578f0b80c85c40ff3812635d1b664"
   },
   "studio/replay/R02-1.json": {
     "bytes": 1983234,
