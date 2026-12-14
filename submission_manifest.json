@@ -12,8 +12,8 @@
     "sha256": "20ea4b918f58e8d861bd0c05ffa6e55f8cc927ac060f035681e3cdefdde8aa8b"
   },
   "README.md": {
-    "bytes": 4073,
-    "sha256": "6170072ea5c09b839fd0cfdf217e251c4808cf514ed640aebd744306086df1cb"
+    "bytes": 5361,
+    "sha256": "51d8bbc1a2b7429c8059f6ad762104abfb9255144e5da7f6febfe8fbc6523a12"
   },
   "docs/INITIAL_OPTIMIZER_SNAPSHOT.md": {
     "bytes": 2375,
@@ -22,6 +22,10 @@
   "docs/RELEASE_STATUS.md": {
     "bytes": 1866,
     "sha256": "ccf7cbe7208422495503cf3c176db2996acbf521e99e98911f5adff5135ca460"
+  },
+  "docs/REVIEWER_GUIDE.md": {
+    "bytes": 2862,
+    "sha256": "66930595179a96c1518145dff90ecc3df443be44e750ed03363716bb7cdcd07f"
   },
   "evidence/failed_attempts/README.md": {
     "bytes": 747,
@@ -2162,6 +2166,10 @@
   "scripts/verify/verify_submission.py": {
     "bytes": 2111,
     "sha256": "b37b39d715cadb4a6bb49217ae739c63c42e56758ca0d2459a61ca54499b8aac"
+  },
+  "scripts/verify_all.py": {
+    "bytes": 1648,
+    "sha256": "2a8594f8c43bd314ac339790aae77c811e79c6146ff59952847ca341ec970898"
   },
   "studio/README.md": {
     "bytes": 773,

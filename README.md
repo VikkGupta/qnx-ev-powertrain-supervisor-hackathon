@@ -4,6 +4,27 @@ QNX Global Hackathon — integrated release v0.9.5-RC1-R. **AI for intelligence.
 
 EVG is the independently authoritative C supervisor running natively in QNX 8.0 x86_64; JEV is a Python advisory estimator and energy-aware torque-split optimizer on the Windows host. The synthetic dual-motor vehicle plant integrates at 1 ms; EVG schedules at 100 Hz with strict fail-stop. JEV cannot directly command the plant.
 
+## Architecture and evidence
+
+```text
+ Windows host                       QNX 8.0 x86_64 guest
+ +---------------------+            +---------------------------+
+ | JEV: adaptive       | UDP advice | EVG: validation, limits,  |
+ | estimator/optimizer |----------->| allocation and fallback   |
+ | Python              |<-----------| SCHED_FIFO 22, qnx-hrt    |
+ +---------------------+ observation+-------------+-------------+
+                                                  | torque commands
+                                                  v
+                                     Simulated dual-motor plant
+                                     10 x 1 ms steps per batch
+```
+
+EVG ran under UID 1000; JEV has no direct plant command authority. The architecture is runtime-assurance-inspired, not a certified safety architecture.
+
+**21/21 recorded cases passed** (including one expected fail-stop); **63,700 control cycles**, **637,000 plant steps**. R03 completed 2,400 cycles with zero torque-shortfall steps despite advisor restart. R08 completed 18,000 cycles with maximum observed response **8.999857 ms** (10 ms deadline). The 0.2223% energy reduction is specific to one matched synthetic scenario.
+
+[Reviewer guide and test matrix](docs/REVIEWER_GUIDE.md) · [Raw public evidence](evidence/release_campaign/RVC-01_20261213T002251Z_f781123f/)
+
 ## Start here
 
 **No QNX installation required for the recorded demonstration.** Clone this repository, then open [Jury Mode](studio/app/jury.html) locally in Chrome or Edge. Click Fullscreen and Play demo for a 64-second guided replay. For detailed signals and all 21 cases, open [Engineering Studio](studio/app/index.html).
@@ -12,8 +33,7 @@ From the repository root on Windows:
 
 ```powershell
 Start-Process .\studio\app\jury.html
-py -3.12 -B .\scripts\verify\verify_submission.py
-py -3.12 -B .\studio\app\build_data.py --check
+py -3.12 -B .\scripts\verify_all.py
 ```
 
 The dashboards are recorded replay of native QNX evidence, not live controller execution. See [Studio instructions](studio/README.md).
