@@ -6,6 +6,10 @@
 
 You will progressively build a small native application, schedule a 100 Hz task, receive an external advisory value, enforce a bounded simulated torque output, interrupt the advisor, reject a deliberately late cycle and independently audit your own CSV. The toy controller does not control hardware and is not the frozen EVG implementation.
 
+## Video Introduction
+
+[Watch the 90-second codelab introduction](https://youtu.be/W14jhBRMOj4)
+
 ```text
  Windows host                       QNX 8.0 target
  advisor.py -- UDP A1 75 -------->  supervisor (C)
