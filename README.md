@@ -4,6 +4,12 @@ QNX Global Hackathon — integrated release v0.9.5-RC1-R. **AI for intelligence.
 
 EVG is the independently authoritative C supervisor running natively in QNX 8.0 x86_64; JEV is a Python advisory estimator and energy-aware torque-split optimizer on the Windows host. The synthetic dual-motor vehicle plant integrates at 1 ms; EVG schedules at 100 Hz with strict fail-stop. JEV cannot directly command the plant.
 
+## Video Demonstrations
+
+- [EVG–JEV — Project Demonstration](https://youtu.be/6V1ow21BIjo)
+- [Build, Break & Verify — QNX 8.0 Codelab](https://youtu.be/W14jhBRMOj4)
+- [Step-by-Step Codelab](./codelab/README.md)
+
 ## Architecture and evidence
 
 ```text
